@@ -8,6 +8,7 @@ import ServicosGrid from '../../../components/ServicosGrid'
 import ClientLogos from '../../../components/ClientLogos'
 // import InstagramFeed from '../../../components/InstagramFeed' // oculto: fotos do CDN do Instagram expiraram, ver components/InstagramFeed.js
 import Favicon from '../../../components/Favicon'
+import { graficaServiceSchema } from '../../../lib/schema'
 import StickyMobileCTA from '../../../components/StickyMobileCTA'
 import LeadPopup from '../../../components/LeadPopup'
 import WhatsAppLink from '../../../components/WhatsAppLink'
@@ -79,36 +80,17 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
   const canonicalUrl = `https://cidades.cirgrafica.com.br/grafica/${estado.toLowerCase()}/${normalizeText(cidade)}`;
   const heroImage = getCityHeroImage(cidade, estado);
 
-  // ✅ Schema.org JSON-LD LocalBusiness + FAQ
-  const schemaData = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "CIR Gráfica",
-    "description": `CIR Gráfica em ${cidade}, referência em embalagens e sacolas personalizadas, brindes personalizados.`,
-    "url": canonicalUrl,
-    "telephone": "+556232021150",
-    "email": "atendimento@cirgrafica.com.br",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. Vereador José Monteiro, N1814",
-      "addressLocality": "Goiânia",
-      "addressRegion": "GO",
-      "postalCode": "74630-010",
-      "addressCountry": "BR"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -16.6864,
-      "longitude": -49.2653
-    },
-    "openingHours": "Mo-Fr 08:00-18:00",
-    "priceRange": "$$",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.6",
-      "reviewCount": "134"
+  // ✅ Schema.org JSON-LD: Service com areaServed na cidade (empresa física fica em Goiânia) + FAQ
+  const schemaData = graficaServiceSchema({
+    name: `Gráfica em ${cidade}`,
+    description: `Embalagens e sacolas personalizadas, brindes e impressão gráfica para ${cidade}, ${estado}, com atendimento online e entrega pela CIR Gráfica.`,
+    url: canonicalUrl,
+    areaServed: {
+      "@type": "City",
+      "name": cidade,
+      "containedInPlace": { "@type": "State", "name": estado, "addressCountry": "BR" }
     }
-  };
+  });
 
   const faqData = {
     "@context": "https://schema.org",

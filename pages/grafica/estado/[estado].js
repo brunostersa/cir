@@ -9,6 +9,7 @@ import WhatsAppLink from '../../../components/WhatsAppLink'
 import cidades from '../../../cidades.json'
 import Head from 'next/head'
 import { normalizeText } from '../../../utils/normalize'
+import { graficaServiceSchema } from '../../../lib/schema'
 
 export async function getStaticPaths() {
   const estados = [...new Set(cidades.map(c => c.estado))]
@@ -41,62 +42,12 @@ export default function GraficaEstado({ estado, cidades }) {
   const pageDescription = `Serviços de gráfica em ${estado}. Embalagens e sacolas personalizadas, brindes personalizados e comunicação visual em todas as cidades do estado. CIR Gráfica - Qualidade e confiança.`;
   const canonicalUrl = `https://cidades.cirgrafica.com.br/grafica/estado/${estado.toLowerCase()}`;
   
-  const schemaData = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "CIR Gráfica",
-    "description": `Serviços de gráfica e embalagens personalizadas em ${estado}`,
-            "url": "https://cidades.cirgrafica.com.br",
-    "telephone": "+556232021150",
-    "email": "atendimento@cirgrafica.com.br",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. Vereador José Monteiro, N1814",
-      "addressLocality": "Goiânia",
-      "addressRegion": "GO",
-      "postalCode": "74630-010",
-      "addressCountry": "BR"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -16.6864,
-      "longitude": -49.2653
-    },
-    "openingHours": "Mo-Fr 08:00-18:00",
-    "priceRange": "$$",
-    "serviceArea": {
-      "@type": "State",
-      "name": estado,
-      "addressCountry": "BR"
-    },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Serviços de Gráfica",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Embalagens e Sacolas"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Banners e Comunicação Visual"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Brindes Personalizados"
-          }
-        }
-      ]
-    }
-  };
+  const schemaData = graficaServiceSchema({
+    name: `Gráfica em ${estado}`,
+    description: `Serviços de gráfica e embalagens personalizadas em ${estado}`,
+    url: canonicalUrl,
+    areaServed: { "@type": "State", "name": estado, "addressCountry": "BR" }
+  });
 
   return (
     <div className="cir-root">
