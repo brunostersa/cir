@@ -8,7 +8,6 @@ import ServicosGrid from '../../../components/ServicosGrid'
 import ClientLogos from '../../../components/ClientLogos'
 // import InstagramFeed from '../../../components/InstagramFeed' // oculto: fotos do CDN do Instagram expiraram, ver components/InstagramFeed.js
 import Favicon from '../../../components/Favicon'
-import { graficaServiceSchema } from '../../../lib/schema'
 import StickyMobileCTA from '../../../components/StickyMobileCTA'
 import LeadPopup from '../../../components/LeadPopup'
 import WhatsAppLink from '../../../components/WhatsAppLink'
@@ -20,6 +19,7 @@ import cityContent from '../../../data/cityContent.json'
 import Head from 'next/head'
 import { normalizeText } from '../../../utils/normalize'
 import { getCityHeroImage } from '../../../lib/cityHeroImage'
+import { SITE_URL, UF_NOMES, organization, serviceSchema, breadcrumbSchema, faqSchema, graph } from '../../../lib/schema'
 
 export async function getStaticPaths() {
   const paths = cidades.map(c => ({
@@ -65,12 +65,24 @@ export async function getStaticProps({ params }) {
 function defaultContent(cidade, estado) {
   return {
     metaDescription: `Gráfica em ${cidade}, ${estado}. Embalagens e sacolas personalizadas, brindes personalizados com qualidade e entrega rápida. Solicite seu orçamento agora.`,
-    intro: `Há mais de 20 anos, a CIR Gráfica atende empresas em ${cidade} com qualidade reconhecida em todo o Brasil. Nosso atendimento é online e rápido: você solicita, nós refinamos, validamos e entregamos na sua cidade. Do cartão de visita ao catálogo empresarial, unimos tecnologia, acabamento impecável e agilidade para fazer sua marca ser sentida.`,
-    about: `Desde 1999, a CIR Gráfica atende empresas em ${cidade} com soluções digitais simplificadas. Você faz o pedido online, nós cuidamos da produção e entrega. Sem burocracia, sem telefonemas, apenas qualidade garantida com atendimento rápido via WhatsApp, email e chat. Especialistas em embalagens personalizadas, sacolas, cartões e muito mais.`,
+    intro: `Com mais de 25 anos de mercado, a CIR Gráfica atende empresas de ${cidade} de forma 100% online. Você solicita, nós refinamos e validamos o arquivo, produzimos em Goiânia e enviamos o material pronto para a sua cidade. Do cartão de visita ao catálogo empresarial, unimos tecnologia, acabamento impecável e agilidade para fazer sua marca ser sentida.`,
+    about: `Fundada em 1999, a CIR Gráfica produz em Goiânia (GO) e atende clientes de ${cidade} e de todo o Brasil online. Você faz o pedido, nós cuidamos da produção e do envio. Sem burocracia, sem telefonemas, apenas qualidade garantida com atendimento rápido via WhatsApp, email e chat. Especialistas em embalagens personalizadas, sacolas, cartões e muito mais.`,
     servicesIntro: `Solicite seu orçamento online em minutos. Envie seus materiais, especificações e prazos através do nosso formulário. Nossa equipe avalia e retorna com a melhor proposta em até 2 horas. Sem obrigação, sem surpresas. Confira todos os serviços disponíveis:`,
     note: `Com uma estrutura moderna e equipamentos de última geração, realizamos desde pequenas impressões digitais até grandes produções offset, garantindo a melhor relação custo-benefício. Cada projeto recebe atenção aos detalhes para assegurar um acabamento impecável e uma experiência visual diferenciada. Nossa equipe está preparada para oferecer suporte completo, desde a escolha dos materiais até a finalização, proporcionando resultados que fazem a diferença.`,
     testimonial: `Excelente atendimento, prazo cumprido e impressão impecável. Recomendo a CIR Gráfica!`
   };
+}
+
+// Fonte única do FAQ: renderizado na página e no FAQPage do schema.
+function cityFaq(cidade, estado) {
+  return [
+    { q: 'Como faço para solicitar um orçamento online?', a: 'Preencha o formulário no site ou envie sua solicitação por WhatsApp. Nós retornamos em até 2 horas.' },
+    { q: `Vocês entregam em ${cidade}?`, a: `Sim. Produzimos em Goiânia e enviamos o material pronto para ${cidade} (${estado}) e para qualquer cidade do Brasil. O prazo de entrega varia por região: consulte nossa equipe para saber o prazo para ${cidade}.` },
+    { q: `A CIR Gráfica tem loja em ${cidade}?`, a: `Não. A CIR Gráfica tem sede e produção em Goiânia (GO) e atende ${cidade} 100% online: orçamento, aprovação da arte e acompanhamento pelo WhatsApp ou e-mail, com envio até você.` },
+    { q: 'Qual o prazo de produção?', a: 'Varia conforme o material: alguns itens saem em 24h, outros em 3 a 5 dias. Você escolhe o prazo que mais convém.' },
+    { q: 'Posso acompanhar meu pedido?', a: 'Sim. Enviamos atualizações por e-mail e WhatsApp durante toda a produção.' },
+    { q: 'Vocês oferecem design também?', a: 'Indicamos designers parceiros, ou você envia o arquivo pronto. Nossa equipe revisa tudo antes de produzir.' }
+  ];
 }
 
 export default function GraficaCidade({ cidade, estado, cidadesProximas, content }) {
@@ -80,49 +92,27 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
   const canonicalUrl = `https://cidades.cirgrafica.com.br/grafica/${estado.toLowerCase()}/${normalizeText(cidade)}`;
   const heroImage = getCityHeroImage(cidade, estado);
 
-  // ✅ Schema.org JSON-LD: Service com areaServed na cidade (empresa física fica em Goiânia) + FAQ
-  const schemaData = graficaServiceSchema({
-    name: `Gráfica em ${cidade}`,
-    description: `Embalagens e sacolas personalizadas, brindes e impressão gráfica para ${cidade}, ${estado}, com atendimento online e entrega pela CIR Gráfica.`,
-    url: canonicalUrl,
-    areaServed: {
-      "@type": "City",
-      "name": cidade,
-      "containedInPlace": { "@type": "State", "name": estado, "addressCountry": "BR" }
-    }
-  });
-
-  const faqData = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": `Vocês fazem entrega de materiais em ${cidade}?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `Sim! Fazemos entrega de materiais em toda a cidade de ${cidade} e região metropolitana.`
-        }
-      },
-      {
-        "@type": "Question",
-        "name": `Qual o prazo médio de produção?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `O prazo varia conforme o tipo de projeto, pois cada material exige um tempo de produção diferente.`
-        }
-      },
-      {
-        "@type": "Question",
-        "name": `Vocês oferecem design também?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `Podemos indicar designers parceiros de confiança e ajudar a orientar no desenvolvimento da arte.`
-        }
+  const nomeEstado = UF_NOMES[estado] || estado;
+  const faq = cityFaq(cidade, estado);
+  const schemaData = graph(
+    organization,
+    serviceSchema({
+      name: `Gráfica em ${cidade}, ${estado}`,
+      description: `Embalagens, sacolas, cartões de visita e materiais impressos produzidos pela CIR Gráfica em Goiânia e enviados para ${cidade}, ${estado}. Atendimento online.`,
+      url: canonicalUrl,
+      areaServed: {
+        "@type": "City",
+        "name": cidade,
+        "containedInPlace": { "@type": "State", "name": nomeEstado, "addressCountry": "BR" }
       }
-    ]
-  };
-  
+    }),
+    breadcrumbSchema([
+      { name: 'Início', url: `${SITE_URL}/` },
+      { name: `Gráfica em ${nomeEstado}`, url: `${SITE_URL}/grafica/estado/${estado.toLowerCase()}` },
+      { name: `Gráfica em ${cidade}`, url: canonicalUrl }
+    ]),
+    faqSchema(faq)
+  );
 
   return (
     <div className="cir-root">
@@ -148,7 +138,6 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
         <meta name="geo.region" content={`BR-${estado}`} />
         <meta name="geo.placename" content={cidade} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
       </Head>
 
 
@@ -262,11 +251,9 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
         <span className="cir-s-tag cir-reveal">Dúvidas frequentes</span>
         <h2 className="cp-h2 cir-reveal cir-reveal--d1">Dúvidas Sobre Nosso Atendimento Online</h2>
         <ul className="cp-faq">
-          <li><strong>Como faço para solicitar um orçamento online?</strong> Preencha o formulário no site ou envie sua solicitação por WhatsApp. Nós retornamos em até 2 horas.</li>
-          <li><strong>Vocês entregam em {cidade}?</strong> Sim! Entregamos em toda a cidade e região, fazemos seu atendimento online, refinamos seu material, validamos e enviamos para qualquer lugar do Brasil.</li>
-          <li><strong>Qual o prazo de produção?</strong> Varia conforme o material: alguns itens saem em 24h, outros em 3-5 dias. Você escolhe o prazo que mais convém.</li>
-          <li><strong>Posso acompanhar meu pedido?</strong> Sim! Enviamos atualizações por email e WhatsApp durante toda a produção.</li>
-          <li><strong>Vocês oferecem design também?</strong> Sim, indicamos designers parceiros ou você envia o arquivo pronto. Nossa equipe revisa tudo antes de produzir.</li>
+          {faq.map(({ q, a }) => (
+            <li key={q}><strong>{q}</strong> {a}</li>
+          ))}
         </ul>
       </div>
 

@@ -17,6 +17,8 @@ const SYSTEM_PROMPT = `Você escreve variações de texto para páginas de SEO l
 
 Fatos que devem permanecer verdadeiros em toda variação (não invente números diferentes):
 - Fundada em 1999, mais de 25 anos de mercado.
+- Sede e produção em Goiânia (GO). Não tem loja, filial ou equipe em outras cidades: atende as demais cidades online e envia o material pronto.
+- Nunca diga que a CIR nasceu, está presente, é referência ou atende há anos na cidade da página, nem invente números de clientes nela.
 - Atendimento 100% online: pedido, orçamento e produção sem burocracia, via WhatsApp, e-mail ou formulário.
 - Especialidade: embalagens personalizadas, sacolas, cartões de visita, materiais institucionais e promocionais, brindes personalizados.
 - Resposta ao orçamento em até 2 horas.
@@ -27,8 +29,8 @@ Escreva 6 textos curtos para a cidade indicada, cada um com a MESMA função do 
 
 Textos de referência (função e tamanho aproximado de cada campo — não copie, reescreva):
 1. metaDescription (~155 caracteres, meta description de SEO): "Gráfica em {cidade}, {estado}. Embalagens e sacolas personalizadas, brindes personalizados com qualidade e entrega rápida. Solicite seu orçamento agora."
-2. intro (parágrafo de abertura, ~3 frases): "Há mais de 20 anos, a CIR Gráfica atende empresas em {cidade} com qualidade reconhecida em todo o Brasil. Nosso atendimento é online e rápido: você solicita, nós refinamos, validamos e entregamos na sua cidade. Do cartão de visita ao catálogo empresarial, unimos tecnologia, acabamento impecável e agilidade para fazer sua marca ser sentida."
-3. about (parágrafo "quem somos", ~4 frases): "Desde 1999, a CIR Gráfica atende empresas em {cidade} com soluções digitais simplificadas. Você faz o pedido online, nós cuidamos da produção e entrega. Sem burocracia, sem telefonemas, apenas qualidade garantida com atendimento rápido via WhatsApp, email e chat. Especialistas em embalagens personalizadas, sacolas, cartões e muito mais."
+2. intro (parágrafo de abertura, ~3 frases): "Com mais de 25 anos de mercado, a CIR Gráfica atende empresas de {cidade} de forma 100% online. Você solicita, nós refinamos e validamos o arquivo, produzimos em Goiânia e enviamos o material pronto para a sua cidade. Do cartão de visita ao catálogo empresarial, unimos tecnologia, acabamento impecável e agilidade para fazer sua marca ser sentida."
+3. about (parágrafo "quem somos", ~4 frases): "Fundada em 1999, a CIR Gráfica produz em Goiânia (GO) e atende clientes de {cidade} e de todo o Brasil online. Você faz o pedido, nós cuidamos da produção e do envio. Sem burocracia, sem telefonemas, apenas qualidade garantida com atendimento rápido via WhatsApp, email e chat. Especialistas em embalagens personalizadas, sacolas, cartões e muito mais."
 4. servicesIntro (parágrafo antes da lista de serviços, ~2 frases): "Solicite seu orçamento online em minutos. Envie seus materiais, especificações e prazos através do nosso formulário. Nossa equipe avalia e retorna com a melhor proposta em até 2 horas. Sem obrigação, sem surpresas. Confira todos os serviços disponíveis:"
 5. note (parágrafo de fechamento da seção de serviços, ~3 frases): "Com uma estrutura moderna e equipamentos de última geração, realizamos desde pequenas impressões digitais até grandes produções offset, garantindo a melhor relação custo-benefício. Cada projeto recebe atenção aos detalhes para assegurar um acabamento impecável e uma experiência visual diferenciada. Nossa equipe está preparada para oferecer suporte completo, desde a escolha dos materiais até a finalização, proporcionando resultados que fazem a diferença."
 6. testimonial (depoimento fictício de cliente, 1 frase entre aspas, tom de cliente satisfeito): "Excelente atendimento, prazo cumprido e impressão impecável. Recomendo a CIR Gráfica!"

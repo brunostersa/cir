@@ -9,7 +9,7 @@ import WhatsAppLink from '../../../components/WhatsAppLink'
 import cidades from '../../../cidades.json'
 import Head from 'next/head'
 import { normalizeText } from '../../../utils/normalize'
-import { graficaServiceSchema } from '../../../lib/schema'
+import { SITE_URL, UF_NOMES, organization, serviceSchema, breadcrumbSchema, graph } from '../../../lib/schema'
 
 export async function getStaticPaths() {
   const estados = [...new Set(cidades.map(c => c.estado))]
@@ -42,12 +42,20 @@ export default function GraficaEstado({ estado, cidades }) {
   const pageDescription = `Serviços de gráfica em ${estado}. Embalagens e sacolas personalizadas, brindes personalizados e comunicação visual em todas as cidades do estado. CIR Gráfica - Qualidade e confiança.`;
   const canonicalUrl = `https://cidades.cirgrafica.com.br/grafica/estado/${estado.toLowerCase()}`;
   
-  const schemaData = graficaServiceSchema({
-    name: `Gráfica em ${estado}`,
-    description: `Serviços de gráfica e embalagens personalizadas em ${estado}`,
-    url: canonicalUrl,
-    areaServed: { "@type": "State", "name": estado, "addressCountry": "BR" }
-  });
+  const nomeEstado = UF_NOMES[estado] || estado;
+  const schemaData = graph(
+    organization,
+    serviceSchema({
+      name: `Gráfica em ${nomeEstado}`,
+      description: `Embalagens, sacolas e materiais impressos produzidos pela CIR Gráfica em Goiânia e enviados para cidades de ${nomeEstado}. Atendimento online.`,
+      url: canonicalUrl,
+      areaServed: { "@type": "State", "name": nomeEstado, "addressCountry": "BR" }
+    }),
+    breadcrumbSchema([
+      { name: 'Início', url: `${SITE_URL}/` },
+      { name: `Gráfica em ${nomeEstado}`, url: canonicalUrl }
+    ])
+  );
 
   return (
     <div className="cir-root">
