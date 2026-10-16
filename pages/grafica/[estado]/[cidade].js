@@ -19,7 +19,7 @@ import cityContent from '../../../data/cityContent.json'
 import Head from 'next/head'
 import { normalizeText } from '../../../utils/normalize'
 import { getCityHeroImage } from '../../../lib/cityHeroImage'
-import { SITE_URL, UF_NOMES, organization, serviceSchema, breadcrumbSchema, faqSchema, graph } from '../../../lib/schema'
+import { SITE_URL, UF_NOMES, emEstado, organization, serviceSchema, breadcrumbSchema, faqSchema, graph } from '../../../lib/schema'
 
 export async function getStaticPaths() {
   const paths = cidades.map(c => ({
@@ -29,6 +29,14 @@ export async function getStaticPaths() {
     }
   }));
   return { paths, fallback: false };
+}
+
+function distanciaKm(a, b) {
+  const rad = (g) => (g * Math.PI) / 180;
+  const dLat = rad(b.lat - a.lat);
+  const dLng = rad(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 6371 * 2 * Math.asin(Math.sqrt(h));
 }
 
 export async function getStaticProps({ params }) {
@@ -43,10 +51,12 @@ export async function getStaticProps({ params }) {
     };
   }
 
-  // 🔗 pega cidades próximas do mesmo estado
+  // 🔗 cidades mais próximas por distância real (lat/lng do IBGE), de qualquer estado
   const cidadesProximas = cidades
-    .filter(c => c.estado === cidadeData.estado && c.cidade !== cidadeData.cidade)
-    .slice(0, 5);
+    .filter(c => c !== cidadeData)
+    .map(c => ({ cidade: c.cidade, estado: c.estado, km: Math.round(distanciaKm(cidadeData, c)) }))
+    .sort((a, b) => a.km - b.km)
+    .slice(0, 6);
 
   const contentKey = `${cidadeData.estado.toLowerCase()}_${normalizeText(cidadeData.cidade)}`;
   const content = cityContent[contentKey] || null;
@@ -81,13 +91,14 @@ function cityFaq(cidade, estado) {
     { q: `A CIR Gráfica tem loja em ${cidade}?`, a: `Não. A CIR Gráfica tem sede e produção em Goiânia (GO) e atende ${cidade} 100% online: orçamento, aprovação da arte e acompanhamento pelo WhatsApp ou e-mail, com envio até você.` },
     { q: 'Qual o prazo de produção?', a: 'Varia conforme o material: alguns itens saem em 24h, outros em 3 a 5 dias. Você escolhe o prazo que mais convém.' },
     { q: 'Posso acompanhar meu pedido?', a: 'Sim. Enviamos atualizações por e-mail e WhatsApp durante toda a produção.' },
-    { q: 'Vocês oferecem design também?', a: 'Indicamos designers parceiros, ou você envia o arquivo pronto. Nossa equipe revisa tudo antes de produzir.' }
+    { q: 'Vocês oferecem design também?', a: 'Indicamos designers parceiros, ou você envia o arquivo pronto. Nossa equipe revisa tudo antes de produzir.' },
+    { q: 'A CIR Gráfica oferece trabalho em casa montando sacolas?', a: 'Não. A CIR Gráfica não contrata montagem de sacolas em casa nem oferece vagas desse tipo. Este canal é para empresas que querem encomendar sacolas e embalagens personalizadas.' }
   ];
 }
 
 export default function GraficaCidade({ cidade, estado, cidadesProximas, content }) {
   const copy = content || defaultContent(cidade, estado);
-  const pageTitle = `Gráfica em ${cidade} – Embalagens, Sacolas e Brindes | CIR Gráfica`;
+  const pageTitle = `Gráfica em ${cidade}, ${estado}: Embalagens, Sacolas e Impressão | CIR`;
   const pageDescription = copy.metaDescription;
   const canonicalUrl = `https://cidades.cirgrafica.com.br/grafica/${estado.toLowerCase()}/${normalizeText(cidade)}`;
   const heroImage = getCityHeroImage(cidade, estado);
@@ -108,7 +119,7 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
     }),
     breadcrumbSchema([
       { name: 'Início', url: `${SITE_URL}/` },
-      { name: `Gráfica em ${nomeEstado}`, url: `${SITE_URL}/grafica/estado/${estado.toLowerCase()}` },
+      { name: `Gráfica ${emEstado(estado)}`, url: `${SITE_URL}/grafica/estado/${estado.toLowerCase()}` },
       { name: `Gráfica em ${cidade}`, url: canonicalUrl }
     ]),
     faqSchema(faq)
@@ -147,8 +158,16 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
       {/* Hero / Intro */}
       <div className="cp-hero">
         <h1 className="cp-h1">
-          Gráfica em <em>{cidade}</em> – Atendimento online com qualidade e excelência nos detalhes.
+          Gráfica em <em>{cidade}</em>, {estado}
         </h1>
+        <p className="cp-lead">Atendimento online com qualidade e atenção aos detalhes.</p>
+        <p className="cp-answer">
+          A <strong>CIR Gráfica</strong> (CIRGRAFICA E EDITORA LTDA, desde 1999) é uma gráfica com sede e produção
+          própria em Goiânia (GO) que atende empresas de {cidade} 100% online. Você envia o pedido por WhatsApp,
+          e-mail ou formulário, recebe o orçamento em até 2 horas, aprova a arte e recebe o material pronto em {cidade}.
+          Produzimos embalagens, sacolas, cartões de visita e materiais institucionais, em impressão digital
+          para pequenas tiragens e offset para grandes. O prazo de entrega para {cidade} é informado pela equipe no orçamento.
+        </p>
         <p className="cp-intro cir-reveal cir-reveal--d2">{copy.intro}</p>
       </div>
 
@@ -199,6 +218,51 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
         <div className="cp-note">
           <p className="cp-body">{copy.note}</p>
         </div>
+      </div>
+
+      <hr className="cir-divider" />
+
+      {/* Embalagens e sacolas: maior demanda de busca por cidade */}
+      <div className="cir-section" id="embalagens-e-sacolas">
+        <span className="cir-s-tag cir-reveal">Mais pedidos</span>
+        <h2 className="cp-h2 cir-reveal cir-reveal--d1">Embalagens e sacolas personalizadas em {cidade}</h2>
+        <p className="cp-body">
+          Embalagens e sacolas com a sua marca são os pedidos mais procurados por empresas de {cidade}.
+          Produzimos em Goiânia e enviamos prontas para a sua cidade.
+        </p>
+        <div className="cp-services-grid">
+          <div className="cp-service">
+            <img src="/galeria/embalagem-produto.png" alt={`Embalagem personalizada para empresas de ${cidade}`} className="cp-service-img" loading="lazy" />
+            <h3>Embalagens personalizadas em {cidade}</h3>
+            <p>Caixas, embalagens de presente e de envio para e-commerce, alimentos, cosméticos e lojas, com a identidade da sua marca.</p>
+            <ul>
+              <li>Caixas de presente e premium</li>
+              <li>Caixas de envio corporativo e e-commerce</li>
+              <li>Rótulos e etiquetas personalizadas</li>
+              <li>Acabamentos como laminação, verniz UV e hot stamping</li>
+            </ul>
+            <WhatsAppLink message={`Olá! Sou de ${cidade} e quero um orçamento de embalagens personalizadas.`} source="secao_embalagens_cidade" cidade={cidade} estado={estado} className="cp-service-link">
+              Orçamento de embalagens →
+            </WhatsAppLink>
+          </div>
+          <div className="cp-service">
+            <img src="/galeria/sacola-com-marca.png" alt={`Sacola personalizada com marca para lojas de ${cidade}`} className="cp-service-img" loading="lazy" />
+            <h3>Sacolas personalizadas em {cidade}</h3>
+            <p>Sacolas de papel com a sua marca para lojas, eventos e presentes, com alça e acabamento à escolha.</p>
+            <ul>
+              <li>Sacolas de papel kraft e papel branco</li>
+              <li>Sacolas para lojas, boutiques e eventos</li>
+              <li>Pequenas tiragens em digital, grandes em offset</li>
+              <li>Tiragem mínima e prazo informados no orçamento</li>
+            </ul>
+            <WhatsAppLink message={`Olá! Sou de ${cidade} e quero um orçamento de sacolas personalizadas.`} source="secao_sacolas_cidade" cidade={cidade} estado={estado} className="cp-service-link">
+              Orçamento de sacolas →
+            </WhatsAppLink>
+          </div>
+        </div>
+        <p className="cp-body cp-more">
+          Veja modelos e acabamentos em <a href="https://www.cirgrafica.com.br/oquefazemos/embalagens-e-sacolas/">embalagens e sacolas da CIR Gráfica</a>.
+        </p>
       </div>
 
       {/* Galeria */}
@@ -262,13 +326,16 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
       {/* Cidades próximas */}
       <div className="cir-section cir-section--light">
         <span className="cir-s-tag cir-reveal">Atendemos também em</span>
-        <h2 className="cp-h2 cir-reveal cir-reveal--d1">Cidades próximas</h2>
+        <h2 className="cp-h2 cir-reveal cir-reveal--d1">Cidades próximas de {cidade}</h2>
         <div className="cp-nearby">
           {cidadesProximas.map((c, i) => (
             <a key={i} href={`/grafica/${c.estado.toLowerCase()}/${normalizeText(c.cidade)}`}>
-              Gráfica em {c.cidade} →
+              Gráfica em {c.cidade}, {c.estado} ({c.km} km) →
             </a>
           ))}
+          <a href={`/grafica/estado/${estado.toLowerCase()}`}>
+            Todas as cidades atendidas {emEstado(estado)} →
+          </a>
         </div>
       </div>
 

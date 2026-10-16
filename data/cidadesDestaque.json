@@ -1,0 +1,295 @@
+{
+ "_fonte": "GSC, impressões de 12/07 a 11/10/2026; top 10 por estado",
+ "porEstado": {
+  "BA": [
+   "vitoria-da-conquista",
+   "itabuna",
+   "lauro-de-freitas",
+   "ilheus",
+   "alagoinhas",
+   "feira-de-santana",
+   "salvador",
+   "barreiras",
+   "camacari",
+   "juazeiro"
+  ],
+  "RO": [
+   "porto-velho",
+   "ji-parana",
+   "ariquemes",
+   "cacoal",
+   "jaru",
+   "guajara-mirim",
+   "rolim-de-moura",
+   "vilhena"
+  ],
+  "CE": [
+   "juazeiro-do-norte",
+   "caucaia",
+   "crato",
+   "itapipoca",
+   "maracanau",
+   "sobral",
+   "iguatu",
+   "fortaleza",
+   "maranguape"
+  ],
+  "MT": [
+   "sinop",
+   "rondonopolis",
+   "varzea-grande",
+   "tangara-da-serra",
+   "barra-do-garcas",
+   "primavera-do-leste",
+   "caceres",
+   "cuiaba",
+   "sorriso"
+  ],
+  "RN": [
+   "parnamirim",
+   "mossoro",
+   "caico",
+   "natal",
+   "currais-novos",
+   "ceara-mirim",
+   "acu",
+   "sao-goncalo-do-amarante"
+  ],
+  "RS": [
+   "pelotas",
+   "caxias-do-sul",
+   "viamao",
+   "porto-alegre",
+   "novo-hamburgo",
+   "gravatai",
+   "passo-fundo",
+   "canoas",
+   "santa-maria",
+   "sao-leopoldo"
+  ],
+  "AL": [
+   "arapiraca",
+   "palmeira-dos-indios",
+   "rio-largo",
+   "penedo",
+   "maceio",
+   "coruripe",
+   "uniao-dos-palmares"
+  ],
+  "PR": [
+   "colombo",
+   "guarapuava",
+   "sao-jose-dos-pinhais",
+   "londrina",
+   "curitiba",
+   "foz-do-iguacu",
+   "paranagua",
+   "cascavel",
+   "maringa"
+  ],
+  "AC": [
+   "rio-branco",
+   "cruzeiro-do-sul",
+   "sena-madureira",
+   "feijo",
+   "brasileia",
+   "placido-de-castro",
+   "xapuri",
+   "tarauaca"
+  ],
+  "PE": [
+   "olinda",
+   "caruaru",
+   "petrolina",
+   "cabo-de-santo-agostinho",
+   "camaragibe",
+   "jaboatao-dos-guararapes",
+   "recife",
+   "garanhuns",
+   "paulista"
+  ],
+  "DF": [
+   "gama",
+   "planaltina",
+   "ceilandia",
+   "samambaia",
+   "brasilia",
+   "taguatinga",
+   "aguas-claras",
+   "sobradinho",
+   "santa-maria"
+  ],
+  "ES": [
+   "guarapari",
+   "cachoeiro-de-itapemirim",
+   "colatina",
+   "vila-velha",
+   "linhares",
+   "cariacica",
+   "serra",
+   "vitoria",
+   "sao-mateus"
+  ],
+  "PA": [
+   "ananindeua",
+   "santarem",
+   "altamira",
+   "maraba",
+   "belem",
+   "abaetetuba",
+   "castanhal",
+   "cameta",
+   "tucurui"
+  ],
+  "TO": [
+   "araguaina",
+   "palmas",
+   "gurupi",
+   "porto-nacional",
+   "colinas-do-tocantins",
+   "guarai",
+   "formoso-do-araguaia",
+   "paraiso-do-tocantins"
+  ],
+  "AP": [
+   "macapa",
+   "santana",
+   "laranjal-do-jari",
+   "oiapoque",
+   "porto-grande",
+   "mazagao",
+   "tartarugalzinho"
+  ],
+  "GO": [
+   "itumbiara",
+   "caldas-novas",
+   "anapolis",
+   "formosa",
+   "senador-canedo",
+   "luziania",
+   "inhumas",
+   "morrinhos",
+   "catalao",
+   "ceres"
+  ],
+  "PB": [
+   "campina-grande",
+   "santa-rita",
+   "patos",
+   "joao-pessoa",
+   "bayeux",
+   "guarabira",
+   "cabedelo",
+   "sousa"
+  ],
+  "RR": [
+   "boa-vista",
+   "rorainopolis",
+   "bonfim",
+   "alto-alegre",
+   "caracarai",
+   "mucajai",
+   "canta"
+  ],
+  "MG": [
+   "montes-claros",
+   "uberaba",
+   "contagem",
+   "juiz-de-fora",
+   "ipatinga",
+   "belo-horizonte",
+   "divinopolis",
+   "ituiutaba",
+   "ribeirao-das-neves",
+   "uberlandia"
+  ],
+  "SE": [
+   "itabaiana",
+   "lagarto",
+   "aracaju",
+   "estancia",
+   "nossa-senhora-do-socorro",
+   "tobias-barreto",
+   "sao-cristovao",
+   "propria"
+  ],
+  "MA": [
+   "imperatriz",
+   "timon",
+   "caxias",
+   "acailandia",
+   "balsas",
+   "sao-luis",
+   "bacabal",
+   "codo",
+   "santa-ines"
+  ],
+  "PI": [
+   "picos",
+   "parnaiba",
+   "teresina",
+   "floriano",
+   "campo-maior",
+   "piripiri",
+   "barras",
+   "uniao"
+  ],
+  "MS": [
+   "ponta-pora",
+   "dourados",
+   "corumba",
+   "aquidauana",
+   "campo-grande",
+   "coxim",
+   "nova-andradina",
+   "navirai",
+   "tres-lagoas"
+  ],
+  "SC": [
+   "criciuma",
+   "joinville",
+   "chapeco",
+   "itajai",
+   "blumenau",
+   "florianopolis",
+   "sao-jose",
+   "lages",
+   "palhoca"
+  ],
+  "RJ": [
+   "duque-de-caxias",
+   "nova-iguacu",
+   "campos-dos-goytacazes",
+   "belford-roxo",
+   "rio-de-janeiro",
+   "sao-goncalo",
+   "macae",
+   "niteroi",
+   "volta-redonda",
+   "petropolis"
+  ],
+  "SP": [
+   "osasco",
+   "guarulhos",
+   "barueri",
+   "campinas",
+   "santo-andre",
+   "sao-paulo",
+   "sorocaba",
+   "sao-jose-dos-campos",
+   "ribeirao-preto",
+   "santos"
+  ],
+  "AM": [
+   "itacoatiara",
+   "manacapuru",
+   "manaus",
+   "parintins",
+   "coari",
+   "humaita",
+   "tefe",
+   "tabatinga",
+   "maues"
+  ]
+ }
+}

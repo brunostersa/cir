@@ -1,1942 +1,487 @@
 [
-  {
-    "cidade": "Brasiléia",
-    "estado": "AC"
-  },
-  {
-    "cidade": "Cruzeiro do Sul",
-    "estado": "AC"
-  },
-  {
-    "cidade": "Feijó",
-    "estado": "AC"
-  },
-  {
-    "cidade": "Plácido de Castro",
-    "estado": "AC"
-  },
-  {
-    "cidade": "Rio Branco",
-    "estado": "AC"
-  },
-  {
-    "cidade": "Sena Madureira",
-    "estado": "AC"
-  },
-  {
-    "cidade": "Tarauacá",
-    "estado": "AC"
-  },
-  {
-    "cidade": "Xapuri",
-    "estado": "AC"
-  },
-  {
-    "cidade": "Arapiraca",
-    "estado": "AL"
-  },
-  {
-    "cidade": "Coruripe",
-    "estado": "AL"
-  },
-  {
-    "cidade": "Maceió",
-    "estado": "AL"
-  },
-  {
-    "cidade": "Palmeira dos Índios",
-    "estado": "AL"
-  },
-  {
-    "cidade": "Penedo",
-    "estado": "AL"
-  },
-  {
-    "cidade": "Rio Largo",
-    "estado": "AL"
-  },
-  {
-    "cidade": "São Miguel dos Campos",
-    "estado": "AL"
-  },
-  {
-    "cidade": "União dos Palmares",
-    "estado": "AL"
-  },
-  {
-    "cidade": "Coari",
-    "estado": "AM"
-  },
-  {
-    "cidade": "Humaitá",
-    "estado": "AM"
-  },
-  {
-    "cidade": "Itacoatiara",
-    "estado": "AM"
-  },
-  {
-    "cidade": "Manacapuru",
-    "estado": "AM"
-  },
-  {
-    "cidade": "Manaus",
-    "estado": "AM"
-  },
-  {
-    "cidade": "Maués",
-    "estado": "AM"
-  },
-  {
-    "cidade": "Parintins",
-    "estado": "AM"
-  },
-  {
-    "cidade": "Tabatinga",
-    "estado": "AM"
-  },
-  {
-    "cidade": "Tefé",
-    "estado": "AM"
-  },
-  {
-    "cidade": "Laranjal do Jari",
-    "estado": "AP"
-  },
-  {
-    "cidade": "Macapá",
-    "estado": "AP"
-  },
-  {
-    "cidade": "Mazagão",
-    "estado": "AP"
-  },
-  {
-    "cidade": "Oiapoque",
-    "estado": "AP"
-  },
-  {
-    "cidade": "Porto Grande",
-    "estado": "AP"
-  },
-  {
-    "cidade": "Santana",
-    "estado": "AP"
-  },
-  {
-    "cidade": "Tartarugalzinho",
-    "estado": "AP"
-  },
-  {
-    "cidade": "Alagoinhas",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Barreiras",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Camaçari",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Feira de Santana",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Ilhéus",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Itabuna",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Juazeiro",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Lauro de Freitas",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Salvador",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Vitória da Conquista",
-    "estado": "BA"
-  },
-  {
-    "cidade": "Caucaia",
-    "estado": "CE"
-  },
-  {
-    "cidade": "Crato",
-    "estado": "CE"
-  },
-  {
-    "cidade": "Fortaleza",
-    "estado": "CE"
-  },
-  {
-    "cidade": "Iguatu",
-    "estado": "CE"
-  },
-  {
-    "cidade": "Itapipoca",
-    "estado": "CE"
-  },
-  {
-    "cidade": "Juazeiro do Norte",
-    "estado": "CE"
-  },
-  {
-    "cidade": "Maracanaú",
-    "estado": "CE"
-  },
-  {
-    "cidade": "Maranguape",
-    "estado": "CE"
-  },
-  {
-    "cidade": "Sobral",
-    "estado": "CE"
-  },
-  {
-    "cidade": "Brasília",
-    "estado": "DF"
-  },
-  {
-    "cidade": "Ceilândia",
-    "estado": "DF"
-  },
-  {
-    "cidade": "Gama",
-    "estado": "DF"
-  },
-  {
-    "cidade": "Planaltina",
-    "estado": "DF"
-  },
-  {
-    "cidade": "Samambaia",
-    "estado": "DF"
-  },
-  {
-    "cidade": "Santa Maria",
-    "estado": "DF"
-  },
-  {
-    "cidade": "Sobradinho",
-    "estado": "DF"
-  },
-  {
-    "cidade": "Taguatinga",
-    "estado": "DF"
-  },
-  {
-    "cidade": "Águas Claras",
-    "estado": "DF"
-  },
-  {
-    "cidade": "Cachoeiro de Itapemirim",
-    "estado": "ES"
-  },
-  {
-    "cidade": "Cariacica",
-    "estado": "ES"
-  },
-  {
-    "cidade": "Colatina",
-    "estado": "ES"
-  },
-  {
-    "cidade": "Guarapari",
-    "estado": "ES"
-  },
-  {
-    "cidade": "Linhares",
-    "estado": "ES"
-  },
-  {
-    "cidade": "Serra",
-    "estado": "ES"
-  },
-  {
-    "cidade": "São Mateus",
-    "estado": "ES"
-  },
-  {
-    "cidade": "Vila Velha",
-    "estado": "ES"
-  },
-  {
-    "cidade": "Vitória",
-    "estado": "ES"
-  },
-  {
-    "cidade": "Abadia de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Abadiânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Acreúna",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Adelândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Alexânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Aloândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Alto Horizonte",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Alto Paraíso de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Alvorada do Norte",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Amaralina",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Americano do Brasil",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Amorinópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Anhanguera",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Anicuns",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Anápolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Aparecida de Goiânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Aparecida do Rio Doce",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Aporé",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Aragarças",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Aragoiânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Araguapaz",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Araçu",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Arenópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Aruanã",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Aurilândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Avelinópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Baliza",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Barro Alto",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Bela Vista de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Bom Jardim de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Bom Jesus de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Bonfinópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Bonópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Brazabrantes",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Britânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Buriti Alegre",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Buriti de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Buritinópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cabeceiras",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cachoeira Alta",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cachoeira Dourada",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cachoeira de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Caiapônia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Caldas Novas",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Caldazinha",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Campestre de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Campinaçu",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Campinorte",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Campo Alegre de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Campo Limpo de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Campos Belos",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Campos Verdes",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Carmo do Rio Verde",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Castelândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Catalão",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Caturaí",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cavalcante",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Caçu",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Ceres",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cezarina",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Chapadão do Céu",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cidade Ocidental",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cocalzinho de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Colinas do Sul",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Corumbaíba",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Corumbá de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cristalina",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cristianópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Crixás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cromínia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Cumari",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Córrego do Ouro",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Damianópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Damolândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Davinópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Diorama",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Divinópolis de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Doverlândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Edealina",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Edéia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Estrela do Norte",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Faina",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Fazenda Nova",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Firminópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Flores de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Formosa",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Formoso",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Gameleira de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Goiandira",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Goianira",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Goianápolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Goianésia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Goiatuba",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Goiânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Gouvelândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Guapó",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Guarani de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Guaraíta",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Guarinos",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Heitoraí",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Hidrolina",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Hidrolândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Iaciara",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Inaciolândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Indiara",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Inhumas",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Ipameri",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Ipiranga de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Iporá",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Israelândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itaberaí",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itaguari",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itaguaru",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itajá",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itapaci",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itapirapuã",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itapuranga",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itarumã",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itauçu",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Itumbiara",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Ivolândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Jandaia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Jaraguá",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Jataí",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Jaupaci",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Jesúpolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Joviânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Jussara",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Lagoa Santa",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Leopoldo de Bulhões",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Luziânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Mairipotaba",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Mambaí",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Mara Rosa",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Marzagão",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Matrinchã",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Maurilândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Mimoso de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Minaçu",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Mineiros",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Moiporá",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Monte Alegre de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Montes Claros de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Montividiu",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Montividiu do Norte",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Morrinhos",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Morro Agudo de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Mossâmedes",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Mozarlândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Mundo Novo",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Mutunópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Nazário",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Nerópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Niquelândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Nova América",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Nova Aurora",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Nova Crixás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Nova Glória",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Nova Iguaçu de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Nova Roma",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Nova Veneza",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Novo Brasil",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Novo Gama",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Novo Planalto",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Orizona",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Ouro Verde de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Ouvidor",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Padre Bernardo",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Palestina de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Palmeiras de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Palmelo",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Palminópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Panamá",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Paranaiguara",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Paraúna",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Perolândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Petrolina de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Pilar de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Piracanjuba",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Piranhas",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Pirenópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Pires do Rio",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Planaltina",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Pontalina",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Porangatu",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Porteirão",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Portelândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Posse",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Professor Jamil",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Quirinópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Rialma",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Rianápolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Rio Quente",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Rio Verde",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Rubiataba",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Sanclerlândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Bárbara de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Cruz de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Fé de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Helena de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Isabel",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Rita do Araguaia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Rita do Novo Destino",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Rosa de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Tereza de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santa Terezinha de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santo Antônio da Barra",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santo Antônio de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Santo Antônio do Descoberto",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Senador Canedo",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Serranópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Silvânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Simolândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São Domingos",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São Francisco de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São João d'Aliança",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São João da Paraúna",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São Luís de Montes Belos",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São Luíz do Norte",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São Miguel do Araguaia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São Miguel do Passa Quatro",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São Patrício",
-    "estado": "GO"
-  },
-  {
-    "cidade": "São Simão",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Sítio d'Abadia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Taquaral de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Teresina de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Terezópolis de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Trindade",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Trombas",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Três Ranchos",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Turvelândia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Turvânia",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Uirapuru",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Uruana",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Uruaçu",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Urutaí",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Valparaíso de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Varjão",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Vianópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Vicentinópolis",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Vila Boa",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Vila Propício",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Água Fria de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Água Limpa",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Águas Lindas de Goiás",
-    "estado": "GO"
-  },
-  {
-    "cidade": "Açailândia",
-    "estado": "MA"
-  },
-  {
-    "cidade": "Bacabal",
-    "estado": "MA"
-  },
-  {
-    "cidade": "Balsas",
-    "estado": "MA"
-  },
-  {
-    "cidade": "Caxias",
-    "estado": "MA"
-  },
-  {
-    "cidade": "Codó",
-    "estado": "MA"
-  },
-  {
-    "cidade": "Imperatriz",
-    "estado": "MA"
-  },
-  {
-    "cidade": "Santa Inês",
-    "estado": "MA"
-  },
-  {
-    "cidade": "São Luís",
-    "estado": "MA"
-  },
-  {
-    "cidade": "Timon",
-    "estado": "MA"
-  },
-  {
-    "cidade": "Araguari",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Araxá",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Belo Horizonte",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Betim",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Contagem",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Divinópolis",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Frutal",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Ipatinga",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Ituiutaba",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Juiz de Fora",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Monte Carmelo",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Montes Claros",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Patos de Minas",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Patrocínio",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Ribeirão das Neves",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Sete Lagoas",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Uberaba",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Uberlândia",
-    "estado": "MG"
-  },
-  {
-    "cidade": "Aquidauana",
-    "estado": "MS"
-  },
-  {
-    "cidade": "Campo Grande",
-    "estado": "MS"
-  },
-  {
-    "cidade": "Corumbá",
-    "estado": "MS"
-  },
-  {
-    "cidade": "Coxim",
-    "estado": "MS"
-  },
-  {
-    "cidade": "Dourados",
-    "estado": "MS"
-  },
-  {
-    "cidade": "Naviraí",
-    "estado": "MS"
-  },
-  {
-    "cidade": "Nova Andradina",
-    "estado": "MS"
-  },
-  {
-    "cidade": "Ponta Porã",
-    "estado": "MS"
-  },
-  {
-    "cidade": "Três Lagoas",
-    "estado": "MS"
-  },
-  {
-    "cidade": "Barra do Garças",
-    "estado": "MT"
-  },
-  {
-    "cidade": "Cuiabá",
-    "estado": "MT"
-  },
-  {
-    "cidade": "Cáceres",
-    "estado": "MT"
-  },
-  {
-    "cidade": "Primavera do Leste",
-    "estado": "MT"
-  },
-  {
-    "cidade": "Rondonópolis",
-    "estado": "MT"
-  },
-  {
-    "cidade": "Sinop",
-    "estado": "MT"
-  },
-  {
-    "cidade": "Sorriso",
-    "estado": "MT"
-  },
-  {
-    "cidade": "Tangará da Serra",
-    "estado": "MT"
-  },
-  {
-    "cidade": "Várzea Grande",
-    "estado": "MT"
-  },
-  {
-    "cidade": "Abaetetuba",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Altamira",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Ananindeua",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Belém",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Cametá",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Castanhal",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Marabá",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Parauapebas",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Santarém",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Tucuruí",
-    "estado": "PA"
-  },
-  {
-    "cidade": "Bayeux",
-    "estado": "PB"
-  },
-  {
-    "cidade": "Cabedelo",
-    "estado": "PB"
-  },
-  {
-    "cidade": "Campina Grande",
-    "estado": "PB"
-  },
-  {
-    "cidade": "Guarabira",
-    "estado": "PB"
-  },
-  {
-    "cidade": "João Pessoa",
-    "estado": "PB"
-  },
-  {
-    "cidade": "Patos",
-    "estado": "PB"
-  },
-  {
-    "cidade": "Santa Rita",
-    "estado": "PB"
-  },
-  {
-    "cidade": "Sousa",
-    "estado": "PB"
-  },
-  {
-    "cidade": "Cabo de Santo Agostinho",
-    "estado": "PE"
-  },
-  {
-    "cidade": "Camaragibe",
-    "estado": "PE"
-  },
-  {
-    "cidade": "Caruaru",
-    "estado": "PE"
-  },
-  {
-    "cidade": "Garanhuns",
-    "estado": "PE"
-  },
-  {
-    "cidade": "Jaboatão dos Guararapes",
-    "estado": "PE"
-  },
-  {
-    "cidade": "Olinda",
-    "estado": "PE"
-  },
-  {
-    "cidade": "Paulista",
-    "estado": "PE"
-  },
-  {
-    "cidade": "Petrolina",
-    "estado": "PE"
-  },
-  {
-    "cidade": "Recife",
-    "estado": "PE"
-  },
-  {
-    "cidade": "Barras",
-    "estado": "PI"
-  },
-  {
-    "cidade": "Campo Maior",
-    "estado": "PI"
-  },
-  {
-    "cidade": "Floriano",
-    "estado": "PI"
-  },
-  {
-    "cidade": "Parnaíba",
-    "estado": "PI"
-  },
-  {
-    "cidade": "Picos",
-    "estado": "PI"
-  },
-  {
-    "cidade": "Piripiri",
-    "estado": "PI"
-  },
-  {
-    "cidade": "Teresina",
-    "estado": "PI"
-  },
-  {
-    "cidade": "União",
-    "estado": "PI"
-  },
-  {
-    "cidade": "Cascavel",
-    "estado": "PR"
-  },
-  {
-    "cidade": "Colombo",
-    "estado": "PR"
-  },
-  {
-    "cidade": "Curitiba",
-    "estado": "PR"
-  },
-  {
-    "cidade": "Foz do Iguaçu",
-    "estado": "PR"
-  },
-  {
-    "cidade": "Guarapuava",
-    "estado": "PR"
-  },
-  {
-    "cidade": "Londrina",
-    "estado": "PR"
-  },
-  {
-    "cidade": "Maringá",
-    "estado": "PR"
-  },
-  {
-    "cidade": "Paranaguá",
-    "estado": "PR"
-  },
-  {
-    "cidade": "Ponta Grossa",
-    "estado": "PR"
-  },
-  {
-    "cidade": "São José dos Pinhais",
-    "estado": "PR"
-  },
-  {
-    "cidade": "Belford Roxo",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "Campos dos Goytacazes",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "Duque de Caxias",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "Macaé",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "Niterói",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "Nova Iguaçu",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "Petrópolis",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "Rio de Janeiro",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "São Gonçalo",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "Volta Redonda",
-    "estado": "RJ"
-  },
-  {
-    "cidade": "Açu",
-    "estado": "RN"
-  },
-  {
-    "cidade": "Caicó",
-    "estado": "RN"
-  },
-  {
-    "cidade": "Ceará-Mirim",
-    "estado": "RN"
-  },
-  {
-    "cidade": "Currais Novos",
-    "estado": "RN"
-  },
-  {
-    "cidade": "Mossoró",
-    "estado": "RN"
-  },
-  {
-    "cidade": "Natal",
-    "estado": "RN"
-  },
-  {
-    "cidade": "Parnamirim",
-    "estado": "RN"
-  },
-  {
-    "cidade": "São Gonçalo do Amarante",
-    "estado": "RN"
-  },
-  {
-    "cidade": "Ariquemes",
-    "estado": "RO"
-  },
-  {
-    "cidade": "Cacoal",
-    "estado": "RO"
-  },
-  {
-    "cidade": "Guajará-Mirim",
-    "estado": "RO"
-  },
-  {
-    "cidade": "Jaru",
-    "estado": "RO"
-  },
-  {
-    "cidade": "Ji-Paraná",
-    "estado": "RO"
-  },
-  {
-    "cidade": "Porto Velho",
-    "estado": "RO"
-  },
-  {
-    "cidade": "Rolim de Moura",
-    "estado": "RO"
-  },
-  {
-    "cidade": "Vilhena",
-    "estado": "RO"
-  },
-  {
-    "cidade": "Alto Alegre",
-    "estado": "RR"
-  },
-  {
-    "cidade": "Boa Vista",
-    "estado": "RR"
-  },
-  {
-    "cidade": "Bonfim",
-    "estado": "RR"
-  },
-  {
-    "cidade": "Cantá",
-    "estado": "RR"
-  },
-  {
-    "cidade": "Caracaraí",
-    "estado": "RR"
-  },
-  {
-    "cidade": "Mucajaí",
-    "estado": "RR"
-  },
-  {
-    "cidade": "Rorainópolis",
-    "estado": "RR"
-  },
-  {
-    "cidade": "Canoas",
-    "estado": "RS"
-  },
-  {
-    "cidade": "Caxias do Sul",
-    "estado": "RS"
-  },
-  {
-    "cidade": "Gravataí",
-    "estado": "RS"
-  },
-  {
-    "cidade": "Novo Hamburgo",
-    "estado": "RS"
-  },
-  {
-    "cidade": "Passo Fundo",
-    "estado": "RS"
-  },
-  {
-    "cidade": "Pelotas",
-    "estado": "RS"
-  },
-  {
-    "cidade": "Porto Alegre",
-    "estado": "RS"
-  },
-  {
-    "cidade": "Santa Maria",
-    "estado": "RS"
-  },
-  {
-    "cidade": "São Leopoldo",
-    "estado": "RS"
-  },
-  {
-    "cidade": "Viamão",
-    "estado": "RS"
-  },
-  {
-    "cidade": "Blumenau",
-    "estado": "SC"
-  },
-  {
-    "cidade": "Chapecó",
-    "estado": "SC"
-  },
-  {
-    "cidade": "Criciúma",
-    "estado": "SC"
-  },
-  {
-    "cidade": "Florianópolis",
-    "estado": "SC"
-  },
-  {
-    "cidade": "Itajaí",
-    "estado": "SC"
-  },
-  {
-    "cidade": "Joinville",
-    "estado": "SC"
-  },
-  {
-    "cidade": "Lages",
-    "estado": "SC"
-  },
-  {
-    "cidade": "Palhoça",
-    "estado": "SC"
-  },
-  {
-    "cidade": "São José",
-    "estado": "SC"
-  },
-  {
-    "cidade": "Aracaju",
-    "estado": "SE"
-  },
-  {
-    "cidade": "Estância",
-    "estado": "SE"
-  },
-  {
-    "cidade": "Itabaiana",
-    "estado": "SE"
-  },
-  {
-    "cidade": "Lagarto",
-    "estado": "SE"
-  },
-  {
-    "cidade": "Nossa Senhora do Socorro",
-    "estado": "SE"
-  },
-  {
-    "cidade": "Propriá",
-    "estado": "SE"
-  },
-  {
-    "cidade": "São Cristóvão",
-    "estado": "SE"
-  },
-  {
-    "cidade": "Tobias Barreto",
-    "estado": "SE"
-  },
-  {
-    "cidade": "Barueri",
-    "estado": "SP"
-  },
-  {
-    "cidade": "Campinas",
-    "estado": "SP"
-  },
-  {
-    "cidade": "Guarulhos",
-    "estado": "SP"
-  },
-  {
-    "cidade": "Osasco",
-    "estado": "SP"
-  },
-  {
-    "cidade": "Ribeirão Preto",
-    "estado": "SP"
-  },
-  {
-    "cidade": "Santo André",
-    "estado": "SP"
-  },
-  {
-    "cidade": "Santos",
-    "estado": "SP"
-  },
-  {
-    "cidade": "Sorocaba",
-    "estado": "SP"
-  },
-  {
-    "cidade": "São Bernardo do Campo",
-    "estado": "SP"
-  },
-  {
-    "cidade": "São Caetano do Sul",
-    "estado": "SP"
-  },
-  {
-    "cidade": "São José dos Campos",
-    "estado": "SP"
-  },
-  {
-    "cidade": "São Paulo",
-    "estado": "SP"
-  },
-  {
-    "cidade": "Araguaína",
-    "estado": "TO"
-  },
-  {
-    "cidade": "Colinas do Tocantins",
-    "estado": "TO"
-  },
-  {
-    "cidade": "Formoso do Araguaia",
-    "estado": "TO"
-  },
-  {
-    "cidade": "Guaraí",
-    "estado": "TO"
-  },
-  {
-    "cidade": "Gurupi",
-    "estado": "TO"
-  },
-  {
-    "cidade": "Palmas",
-    "estado": "TO"
-  },
-  {
-    "cidade": "Paraíso do Tocantins",
-    "estado": "TO"
-  },
-  {
-    "cidade": "Porto Nacional",
-    "estado": "TO"
-  }
+  {"cidade": "Brasiléia", "estado": "AC", "lat": -10.995, "lng": -68.7497},
+  {"cidade": "Cruzeiro do Sul", "estado": "AC", "lat": -7.62762, "lng": -72.6756},
+  {"cidade": "Feijó", "estado": "AC", "lat": -8.17054, "lng": -70.351},
+  {"cidade": "Plácido de Castro", "estado": "AC", "lat": -10.2806, "lng": -67.1371},
+  {"cidade": "Rio Branco", "estado": "AC", "lat": -9.97499, "lng": -67.8243},
+  {"cidade": "Sena Madureira", "estado": "AC", "lat": -9.06596, "lng": -68.6571},
+  {"cidade": "Tarauacá", "estado": "AC", "lat": -8.15697, "lng": -70.7722},
+  {"cidade": "Xapuri", "estado": "AC", "lat": -10.6516, "lng": -68.4969},
+  {"cidade": "Arapiraca", "estado": "AL", "lat": -9.75487, "lng": -36.6615},
+  {"cidade": "Coruripe", "estado": "AL", "lat": -10.1276, "lng": -36.1717},
+  {"cidade": "Maceió", "estado": "AL", "lat": -9.66599, "lng": -35.735},
+  {"cidade": "Palmeira dos Índios", "estado": "AL", "lat": -9.40568, "lng": -36.6328},
+  {"cidade": "Penedo", "estado": "AL", "lat": -10.2874, "lng": -36.5819},
+  {"cidade": "Rio Largo", "estado": "AL", "lat": -9.47783, "lng": -35.8394},
+  {"cidade": "São Miguel dos Campos", "estado": "AL", "lat": -9.78301, "lng": -36.0971},
+  {"cidade": "União dos Palmares", "estado": "AL", "lat": -9.15921, "lng": -36.0223},
+  {"cidade": "Coari", "estado": "AM", "lat": -4.09412, "lng": -63.1441},
+  {"cidade": "Humaitá", "estado": "AM", "lat": -7.51171, "lng": -63.0327},
+  {"cidade": "Itacoatiara", "estado": "AM", "lat": -3.13861, "lng": -58.4449},
+  {"cidade": "Manacapuru", "estado": "AM", "lat": -3.29066, "lng": -60.6216},
+  {"cidade": "Manaus", "estado": "AM", "lat": -3.11866, "lng": -60.0212},
+  {"cidade": "Maués", "estado": "AM", "lat": -3.39289, "lng": -57.7067},
+  {"cidade": "Parintins", "estado": "AM", "lat": -2.63741, "lng": -56.729},
+  {"cidade": "Tabatinga", "estado": "AM", "lat": -4.2416, "lng": -69.9383},
+  {"cidade": "Tefé", "estado": "AM", "lat": -3.36822, "lng": -64.7193},
+  {"cidade": "Laranjal do Jari", "estado": "AP", "lat": -0.804911, "lng": -52.453},
+  {"cidade": "Macapá", "estado": "AP", "lat": 0.034934, "lng": -51.0694},
+  {"cidade": "Mazagão", "estado": "AP", "lat": -0.11336, "lng": -51.2891},
+  {"cidade": "Oiapoque", "estado": "AP", "lat": 3.84074, "lng": -51.8331},
+  {"cidade": "Porto Grande", "estado": "AP", "lat": 0.71243, "lng": -51.4155},
+  {"cidade": "Santana", "estado": "AP", "lat": -0.045434, "lng": -51.1729},
+  {"cidade": "Tartarugalzinho", "estado": "AP", "lat": 1.50652, "lng": -50.9087},
+  {"cidade": "Alagoinhas", "estado": "BA", "lat": -12.1335, "lng": -38.4208},
+  {"cidade": "Barreiras", "estado": "BA", "lat": -12.1439, "lng": -44.9968},
+  {"cidade": "Camaçari", "estado": "BA", "lat": -12.6996, "lng": -38.3263},
+  {"cidade": "Feira de Santana", "estado": "BA", "lat": -12.2664, "lng": -38.9663},
+  {"cidade": "Ilhéus", "estado": "BA", "lat": -14.793, "lng": -39.046},
+  {"cidade": "Itabuna", "estado": "BA", "lat": -14.7876, "lng": -39.2781},
+  {"cidade": "Juazeiro", "estado": "BA", "lat": -9.41622, "lng": -40.5033},
+  {"cidade": "Lauro de Freitas", "estado": "BA", "lat": -12.8978, "lng": -38.321},
+  {"cidade": "Salvador", "estado": "BA", "lat": -12.9718, "lng": -38.5011},
+  {"cidade": "Vitória da Conquista", "estado": "BA", "lat": -14.8615, "lng": -40.8442},
+  {"cidade": "Caucaia", "estado": "CE", "lat": -3.72797, "lng": -38.6619},
+  {"cidade": "Crato", "estado": "CE", "lat": -7.2153, "lng": -39.4103},
+  {"cidade": "Fortaleza", "estado": "CE", "lat": -3.71664, "lng": -38.5423},
+  {"cidade": "Iguatu", "estado": "CE", "lat": -6.36281, "lng": -39.2892},
+  {"cidade": "Itapipoca", "estado": "CE", "lat": -3.49933, "lng": -39.5836},
+  {"cidade": "Juazeiro do Norte", "estado": "CE", "lat": -7.19621, "lng": -39.3076},
+  {"cidade": "Maracanaú", "estado": "CE", "lat": -3.86699, "lng": -38.6259},
+  {"cidade": "Maranguape", "estado": "CE", "lat": -3.89143, "lng": -38.6829},
+  {"cidade": "Sobral", "estado": "CE", "lat": -3.68913, "lng": -40.3482},
+  {"cidade": "Brasília", "estado": "DF", "lat": -15.7795, "lng": -47.9297},
+  {"cidade": "Ceilândia", "estado": "DF", "lat": -15.8197, "lng": -48.1086},
+  {"cidade": "Gama", "estado": "DF", "lat": -16.0194, "lng": -48.0669},
+  {"cidade": "Planaltina", "estado": "DF", "lat": -15.6214, "lng": -47.6487},
+  {"cidade": "Samambaia", "estado": "DF", "lat": -15.8786, "lng": -48.0864},
+  {"cidade": "Santa Maria", "estado": "DF", "lat": -16.0145, "lng": -48.0133},
+  {"cidade": "Sobradinho", "estado": "DF", "lat": -15.6533, "lng": -47.7911},
+  {"cidade": "Taguatinga", "estado": "DF", "lat": -15.8335, "lng": -48.0564},
+  {"cidade": "Águas Claras", "estado": "DF", "lat": -15.8383, "lng": -48.027},
+  {"cidade": "Cachoeiro de Itapemirim", "estado": "ES", "lat": -20.8462, "lng": -41.1198},
+  {"cidade": "Cariacica", "estado": "ES", "lat": -20.2632, "lng": -40.4165},
+  {"cidade": "Colatina", "estado": "ES", "lat": -19.5493, "lng": -40.6269},
+  {"cidade": "Guarapari", "estado": "ES", "lat": -20.6772, "lng": -40.5093},
+  {"cidade": "Linhares", "estado": "ES", "lat": -19.3946, "lng": -40.0643},
+  {"cidade": "Serra", "estado": "ES", "lat": -20.121, "lng": -40.3074},
+  {"cidade": "São Mateus", "estado": "ES", "lat": -18.7214, "lng": -39.8579},
+  {"cidade": "Vila Velha", "estado": "ES", "lat": -20.3417, "lng": -40.2875},
+  {"cidade": "Vitória", "estado": "ES", "lat": -20.3155, "lng": -40.3128},
+  {"cidade": "Abadia de Goiás", "estado": "GO", "lat": -16.7573, "lng": -49.4412},
+  {"cidade": "Abadiânia", "estado": "GO", "lat": -16.197, "lng": -48.7057},
+  {"cidade": "Acreúna", "estado": "GO", "lat": -17.396, "lng": -50.3749},
+  {"cidade": "Adelândia", "estado": "GO", "lat": -16.4127, "lng": -50.1657},
+  {"cidade": "Alexânia", "estado": "GO", "lat": -16.0834, "lng": -48.5076},
+  {"cidade": "Aloândia", "estado": "GO", "lat": -17.7292, "lng": -49.4769},
+  {"cidade": "Alto Horizonte", "estado": "GO", "lat": -14.1978, "lng": -49.3378},
+  {"cidade": "Alto Paraíso de Goiás", "estado": "GO", "lat": -14.1305, "lng": -47.51},
+  {"cidade": "Alvorada do Norte", "estado": "GO", "lat": -14.4797, "lng": -46.491},
+  {"cidade": "Amaralina", "estado": "GO", "lat": -13.9236, "lng": -49.2962},
+  {"cidade": "Americano do Brasil", "estado": "GO", "lat": -16.2514, "lng": -49.9831},
+  {"cidade": "Amorinópolis", "estado": "GO", "lat": -16.6151, "lng": -51.0919},
+  {"cidade": "Anhanguera", "estado": "GO", "lat": -18.3339, "lng": -48.2204},
+  {"cidade": "Anicuns", "estado": "GO", "lat": -16.4642, "lng": -49.9617},
+  {"cidade": "Anápolis", "estado": "GO", "lat": -16.3281, "lng": -48.953},
+  {"cidade": "Aparecida de Goiânia", "estado": "GO", "lat": -16.8198, "lng": -49.2469},
+  {"cidade": "Aparecida do Rio Doce", "estado": "GO", "lat": -18.2941, "lng": -51.1516},
+  {"cidade": "Aporé", "estado": "GO", "lat": -18.9607, "lng": -51.9232},
+  {"cidade": "Aragarças", "estado": "GO", "lat": -15.8955, "lng": -52.2372},
+  {"cidade": "Aragoiânia", "estado": "GO", "lat": -16.9087, "lng": -49.4476},
+  {"cidade": "Araguapaz", "estado": "GO", "lat": -15.0909, "lng": -50.6315},
+  {"cidade": "Araçu", "estado": "GO", "lat": -16.3563, "lng": -49.6804},
+  {"cidade": "Arenópolis", "estado": "GO", "lat": -16.3837, "lng": -51.5563},
+  {"cidade": "Aruanã", "estado": "GO", "lat": -14.9166, "lng": -51.075},
+  {"cidade": "Aurilândia", "estado": "GO", "lat": -16.6773, "lng": -50.4641},
+  {"cidade": "Avelinópolis", "estado": "GO", "lat": -16.4672, "lng": -49.7579},
+  {"cidade": "Baliza", "estado": "GO", "lat": -16.1966, "lng": -52.5393},
+  {"cidade": "Barro Alto", "estado": "GO", "lat": -14.9658, "lng": -48.9086},
+  {"cidade": "Bela Vista de Goiás", "estado": "GO", "lat": -16.9693, "lng": -48.9513},
+  {"cidade": "Bom Jardim de Goiás", "estado": "GO", "lat": -16.2063, "lng": -52.1728},
+  {"cidade": "Bom Jesus de Goiás", "estado": "GO", "lat": -18.2173, "lng": -49.74},
+  {"cidade": "Bonfinópolis", "estado": "GO", "lat": -16.6173, "lng": -48.9616},
+  {"cidade": "Bonópolis", "estado": "GO", "lat": -13.6329, "lng": -49.8106},
+  {"cidade": "Brazabrantes", "estado": "GO", "lat": -16.4281, "lng": -49.3863},
+  {"cidade": "Britânia", "estado": "GO", "lat": -15.2428, "lng": -51.1602},
+  {"cidade": "Buriti Alegre", "estado": "GO", "lat": -18.1378, "lng": -49.0404},
+  {"cidade": "Buriti de Goiás", "estado": "GO", "lat": -16.1792, "lng": -50.4302},
+  {"cidade": "Buritinópolis", "estado": "GO", "lat": -14.4772, "lng": -46.4076},
+  {"cidade": "Cabeceiras", "estado": "GO", "lat": -15.7995, "lng": -46.9265},
+  {"cidade": "Cachoeira Alta", "estado": "GO", "lat": -18.7618, "lng": -50.9432},
+  {"cidade": "Cachoeira Dourada", "estado": "GO", "lat": -18.4859, "lng": -49.4766},
+  {"cidade": "Cachoeira de Goiás", "estado": "GO", "lat": -16.6635, "lng": -50.646},
+  {"cidade": "Caiapônia", "estado": "GO", "lat": -16.9539, "lng": -51.8091},
+  {"cidade": "Caldas Novas", "estado": "GO", "lat": -17.7441, "lng": -48.6246},
+  {"cidade": "Caldazinha", "estado": "GO", "lat": -16.7117, "lng": -49.0013},
+  {"cidade": "Campestre de Goiás", "estado": "GO", "lat": -16.7624, "lng": -49.695},
+  {"cidade": "Campinaçu", "estado": "GO", "lat": -13.787, "lng": -48.5704},
+  {"cidade": "Campinorte", "estado": "GO", "lat": -14.3137, "lng": -49.1511},
+  {"cidade": "Campo Alegre de Goiás", "estado": "GO", "lat": -17.6363, "lng": -47.7768},
+  {"cidade": "Campo Limpo de Goiás", "estado": "GO", "lat": -16.2971, "lng": -49.0895},
+  {"cidade": "Campos Belos", "estado": "GO", "lat": -13.035, "lng": -46.7681},
+  {"cidade": "Campos Verdes", "estado": "GO", "lat": -14.2442, "lng": -49.6528},
+  {"cidade": "Carmo do Rio Verde", "estado": "GO", "lat": -15.3549, "lng": -49.708},
+  {"cidade": "Castelândia", "estado": "GO", "lat": -18.0921, "lng": -50.203},
+  {"cidade": "Catalão", "estado": "GO", "lat": -18.1656, "lng": -47.944},
+  {"cidade": "Caturaí", "estado": "GO", "lat": -16.4447, "lng": -49.4936},
+  {"cidade": "Cavalcante", "estado": "GO", "lat": -13.7976, "lng": -47.4566},
+  {"cidade": "Caçu", "estado": "GO", "lat": -18.5594, "lng": -51.1328},
+  {"cidade": "Ceres", "estado": "GO", "lat": -15.3061, "lng": -49.6},
+  {"cidade": "Cezarina", "estado": "GO", "lat": -16.9718, "lng": -49.7758},
+  {"cidade": "Chapadão do Céu", "estado": "GO", "lat": -18.4073, "lng": -52.549},
+  {"cidade": "Cidade Ocidental", "estado": "GO", "lat": -16.0765, "lng": -47.9252},
+  {"cidade": "Cocalzinho de Goiás", "estado": "GO", "lat": -15.7914, "lng": -48.7747},
+  {"cidade": "Colinas do Sul", "estado": "GO", "lat": -14.1528, "lng": -48.076},
+  {"cidade": "Corumbaíba", "estado": "GO", "lat": -18.1415, "lng": -48.5626},
+  {"cidade": "Corumbá de Goiás", "estado": "GO", "lat": -15.9245, "lng": -48.8117},
+  {"cidade": "Cristalina", "estado": "GO", "lat": -16.7676, "lng": -47.6131},
+  {"cidade": "Cristianópolis", "estado": "GO", "lat": -17.1987, "lng": -48.7034},
+  {"cidade": "Crixás", "estado": "GO", "lat": -14.5412, "lng": -49.974},
+  {"cidade": "Cromínia", "estado": "GO", "lat": -17.2883, "lng": -49.3798},
+  {"cidade": "Cumari", "estado": "GO", "lat": -18.2644, "lng": -48.1511},
+  {"cidade": "Córrego do Ouro", "estado": "GO", "lat": -16.2918, "lng": -50.5503},
+  {"cidade": "Damianópolis", "estado": "GO", "lat": -14.5604, "lng": -46.178},
+  {"cidade": "Damolândia", "estado": "GO", "lat": -16.2544, "lng": -49.3631},
+  {"cidade": "Davinópolis", "estado": "GO", "lat": -18.1501, "lng": -47.5568},
+  {"cidade": "Diorama", "estado": "GO", "lat": -16.2329, "lng": -51.2543},
+  {"cidade": "Divinópolis de Goiás", "estado": "GO", "lat": -13.2853, "lng": -46.3999},
+  {"cidade": "Doverlândia", "estado": "GO", "lat": -16.7188, "lng": -52.3189},
+  {"cidade": "Edealina", "estado": "GO", "lat": -17.4239, "lng": -49.6644},
+  {"cidade": "Edéia", "estado": "GO", "lat": -17.3406, "lng": -49.9295},
+  {"cidade": "Estrela do Norte", "estado": "GO", "lat": -13.8665, "lng": -49.0716},
+  {"cidade": "Faina", "estado": "GO", "lat": -15.4473, "lng": -50.3622},
+  {"cidade": "Fazenda Nova", "estado": "GO", "lat": -16.1834, "lng": -50.7781},
+  {"cidade": "Firminópolis", "estado": "GO", "lat": -16.5778, "lng": -50.304},
+  {"cidade": "Flores de Goiás", "estado": "GO", "lat": -14.4451, "lng": -47.0417},
+  {"cidade": "Formosa", "estado": "GO", "lat": -15.54, "lng": -47.337},
+  {"cidade": "Formoso", "estado": "GO", "lat": -13.6499, "lng": -48.8775},
+  {"cidade": "Gameleira de Goiás", "estado": "GO", "lat": -16.4854, "lng": -48.6454},
+  {"cidade": "Goiandira", "estado": "GO", "lat": -18.1352, "lng": -48.0875},
+  {"cidade": "Goianira", "estado": "GO", "lat": -16.4947, "lng": -49.427},
+  {"cidade": "Goianápolis", "estado": "GO", "lat": -16.5098, "lng": -49.0234},
+  {"cidade": "Goianésia", "estado": "GO", "lat": -15.3118, "lng": -49.1162},
+  {"cidade": "Goiatuba", "estado": "GO", "lat": -18.0105, "lng": -49.3658},
+  {"cidade": "Goiás", "estado": "GO", "lat": -15.9333, "lng": -50.14},
+  {"cidade": "Goiânia", "estado": "GO", "lat": -16.6864, "lng": -49.2643},
+  {"cidade": "Gouvelândia", "estado": "GO", "lat": -18.6238, "lng": -50.0805},
+  {"cidade": "Guapó", "estado": "GO", "lat": -16.8297, "lng": -49.5345},
+  {"cidade": "Guarani de Goiás", "estado": "GO", "lat": -13.9421, "lng": -46.4868},
+  {"cidade": "Guaraíta", "estado": "GO", "lat": -15.6121, "lng": -50.0265},
+  {"cidade": "Guarinos", "estado": "GO", "lat": -14.7292, "lng": -49.7006},
+  {"cidade": "Heitoraí", "estado": "GO", "lat": -15.719, "lng": -49.8268},
+  {"cidade": "Hidrolina", "estado": "GO", "lat": -14.7261, "lng": -49.4634},
+  {"cidade": "Hidrolândia", "estado": "GO", "lat": -16.9626, "lng": -49.2265},
+  {"cidade": "Iaciara", "estado": "GO", "lat": -14.1011, "lng": -46.6335},
+  {"cidade": "Inaciolândia", "estado": "GO", "lat": -18.4869, "lng": -49.9888},
+  {"cidade": "Indiara", "estado": "GO", "lat": -17.1387, "lng": -49.9862},
+  {"cidade": "Inhumas", "estado": "GO", "lat": -16.3611, "lng": -49.5001},
+  {"cidade": "Ipameri", "estado": "GO", "lat": -17.7215, "lng": -48.1581},
+  {"cidade": "Ipiranga de Goiás", "estado": "GO", "lat": -15.1689, "lng": -49.6695},
+  {"cidade": "Iporá", "estado": "GO", "lat": -16.4398, "lng": -51.118},
+  {"cidade": "Israelândia", "estado": "GO", "lat": -16.3144, "lng": -50.9087},
+  {"cidade": "Itaberaí", "estado": "GO", "lat": -16.0206, "lng": -49.806},
+  {"cidade": "Itaguari", "estado": "GO", "lat": -15.918, "lng": -49.6071},
+  {"cidade": "Itaguaru", "estado": "GO", "lat": -15.7565, "lng": -49.6354},
+  {"cidade": "Itajá", "estado": "GO", "lat": -19.0673, "lng": -51.5495},
+  {"cidade": "Itapaci", "estado": "GO", "lat": -14.9522, "lng": -49.5511},
+  {"cidade": "Itapirapuã", "estado": "GO", "lat": -15.8205, "lng": -50.6094},
+  {"cidade": "Itapuranga", "estado": "GO", "lat": -15.5606, "lng": -49.949},
+  {"cidade": "Itarumã", "estado": "GO", "lat": -18.7646, "lng": -51.3485},
+  {"cidade": "Itauçu", "estado": "GO", "lat": -16.2029, "lng": -49.6109},
+  {"cidade": "Itumbiara", "estado": "GO", "lat": -18.4093, "lng": -49.2158},
+  {"cidade": "Ivolândia", "estado": "GO", "lat": -16.5995, "lng": -50.7921},
+  {"cidade": "Jandaia", "estado": "GO", "lat": -17.0481, "lng": -50.1453},
+  {"cidade": "Jaraguá", "estado": "GO", "lat": -15.7529, "lng": -49.3344},
+  {"cidade": "Jataí", "estado": "GO", "lat": -17.8784, "lng": -51.7204},
+  {"cidade": "Jaupaci", "estado": "GO", "lat": -16.1773, "lng": -50.9508},
+  {"cidade": "Jesúpolis", "estado": "GO", "lat": -15.9484, "lng": -49.3739},
+  {"cidade": "Joviânia", "estado": "GO", "lat": -17.802, "lng": -49.6197},
+  {"cidade": "Jussara", "estado": "GO", "lat": -15.8659, "lng": -50.8668},
+  {"cidade": "Lagoa Santa", "estado": "GO", "lat": -19.1832, "lng": -51.3998},
+  {"cidade": "Leopoldo de Bulhões", "estado": "GO", "lat": -16.619, "lng": -48.7428},
+  {"cidade": "Luziânia", "estado": "GO", "lat": -16.253, "lng": -47.95},
+  {"cidade": "Mairipotaba", "estado": "GO", "lat": -17.2975, "lng": -49.4898},
+  {"cidade": "Mambaí", "estado": "GO", "lat": -14.4823, "lng": -46.1165},
+  {"cidade": "Mara Rosa", "estado": "GO", "lat": -14.0148, "lng": -49.1777},
+  {"cidade": "Marzagão", "estado": "GO", "lat": -17.983, "lng": -48.6415},
+  {"cidade": "Matrinchã", "estado": "GO", "lat": -15.4342, "lng": -50.7456},
+  {"cidade": "Maurilândia", "estado": "GO", "lat": -17.9719, "lng": -50.3388},
+  {"cidade": "Mimoso de Goiás", "estado": "GO", "lat": -15.0515, "lng": -48.1611},
+  {"cidade": "Minaçu", "estado": "GO", "lat": -13.5304, "lng": -48.2206},
+  {"cidade": "Mineiros", "estado": "GO", "lat": -17.5654, "lng": -52.5537},
+  {"cidade": "Moiporá", "estado": "GO", "lat": -16.5434, "lng": -50.739},
+  {"cidade": "Monte Alegre de Goiás", "estado": "GO", "lat": -13.2552, "lng": -46.8928},
+  {"cidade": "Montes Claros de Goiás", "estado": "GO", "lat": -16.0059, "lng": -51.3979},
+  {"cidade": "Montividiu", "estado": "GO", "lat": -17.4439, "lng": -51.1728},
+  {"cidade": "Montividiu do Norte", "estado": "GO", "lat": -13.3485, "lng": -48.6853},
+  {"cidade": "Morrinhos", "estado": "GO", "lat": -17.7334, "lng": -49.1059},
+  {"cidade": "Morro Agudo de Goiás", "estado": "GO", "lat": -15.3184, "lng": -50.0553},
+  {"cidade": "Mossâmedes", "estado": "GO", "lat": -16.124, "lng": -50.2136},
+  {"cidade": "Mozarlândia", "estado": "GO", "lat": -14.7457, "lng": -50.5713},
+  {"cidade": "Mundo Novo", "estado": "GO", "lat": -13.7729, "lng": -50.2814},
+  {"cidade": "Mutunópolis", "estado": "GO", "lat": -13.7303, "lng": -49.2745},
+  {"cidade": "Nazário", "estado": "GO", "lat": -16.5808, "lng": -49.8817},
+  {"cidade": "Nerópolis", "estado": "GO", "lat": -16.4047, "lng": -49.2227},
+  {"cidade": "Niquelândia", "estado": "GO", "lat": -14.4662, "lng": -48.4599},
+  {"cidade": "Nova América", "estado": "GO", "lat": -15.0206, "lng": -49.8953},
+  {"cidade": "Nova Aurora", "estado": "GO", "lat": -18.0597, "lng": -48.2552},
+  {"cidade": "Nova Crixás", "estado": "GO", "lat": -14.0957, "lng": -50.33},
+  {"cidade": "Nova Glória", "estado": "GO", "lat": -15.145, "lng": -49.5737},
+  {"cidade": "Nova Iguaçu de Goiás", "estado": "GO", "lat": -14.2868, "lng": -49.3872},
+  {"cidade": "Nova Roma", "estado": "GO", "lat": -13.7388, "lng": -46.8734},
+  {"cidade": "Nova Veneza", "estado": "GO", "lat": -16.3695, "lng": -49.3168},
+  {"cidade": "Novo Brasil", "estado": "GO", "lat": -16.0313, "lng": -50.7113},
+  {"cidade": "Novo Gama", "estado": "GO", "lat": -16.0592, "lng": -48.0417},
+  {"cidade": "Novo Planalto", "estado": "GO", "lat": -13.2424, "lng": -49.506},
+  {"cidade": "Orizona", "estado": "GO", "lat": -17.0334, "lng": -48.2964},
+  {"cidade": "Ouro Verde de Goiás", "estado": "GO", "lat": -16.2181, "lng": -49.1942},
+  {"cidade": "Ouvidor", "estado": "GO", "lat": -18.2277, "lng": -47.8355},
+  {"cidade": "Padre Bernardo", "estado": "GO", "lat": -15.1605, "lng": -48.2833},
+  {"cidade": "Palestina de Goiás", "estado": "GO", "lat": -16.7392, "lng": -51.5309},
+  {"cidade": "Palmeiras de Goiás", "estado": "GO", "lat": -16.8044, "lng": -49.924},
+  {"cidade": "Palmelo", "estado": "GO", "lat": -17.3258, "lng": -48.426},
+  {"cidade": "Palminópolis", "estado": "GO", "lat": -16.7924, "lng": -50.1652},
+  {"cidade": "Panamá", "estado": "GO", "lat": -18.1783, "lng": -49.355},
+  {"cidade": "Paranaiguara", "estado": "GO", "lat": -18.9141, "lng": -50.6539},
+  {"cidade": "Paraúna", "estado": "GO", "lat": -16.9463, "lng": -50.4484},
+  {"cidade": "Perolândia", "estado": "GO", "lat": -17.5258, "lng": -52.065},
+  {"cidade": "Petrolina de Goiás", "estado": "GO", "lat": -16.0968, "lng": -49.3364},
+  {"cidade": "Pilar de Goiás", "estado": "GO", "lat": -14.7608, "lng": -49.5784},
+  {"cidade": "Piracanjuba", "estado": "GO", "lat": -17.302, "lng": -49.017},
+  {"cidade": "Piranhas", "estado": "GO", "lat": -16.4258, "lng": -51.8235},
+  {"cidade": "Pirenópolis", "estado": "GO", "lat": -15.8507, "lng": -48.9584},
+  {"cidade": "Pires do Rio", "estado": "GO", "lat": -17.3019, "lng": -48.2768},
+  {"cidade": "Planaltina", "estado": "GO", "lat": -15.452, "lng": -47.6089},
+  {"cidade": "Pontalina", "estado": "GO", "lat": -17.5225, "lng": -49.4489},
+  {"cidade": "Porangatu", "estado": "GO", "lat": -13.4391, "lng": -49.1503},
+  {"cidade": "Porteirão", "estado": "GO", "lat": -17.8143, "lng": -50.1653},
+  {"cidade": "Portelândia", "estado": "GO", "lat": -17.3554, "lng": -52.6799},
+  {"cidade": "Posse", "estado": "GO", "lat": -14.0859, "lng": -46.3704},
+  {"cidade": "Professor Jamil", "estado": "GO", "lat": -17.2497, "lng": -49.244},
+  {"cidade": "Quirinópolis", "estado": "GO", "lat": -18.4472, "lng": -50.4547},
+  {"cidade": "Rialma", "estado": "GO", "lat": -15.3145, "lng": -49.5814},
+  {"cidade": "Rianápolis", "estado": "GO", "lat": -15.4456, "lng": -49.5114},
+  {"cidade": "Rio Quente", "estado": "GO", "lat": -17.774, "lng": -48.7725},
+  {"cidade": "Rio Verde", "estado": "GO", "lat": -17.7923, "lng": -50.9192},
+  {"cidade": "Rubiataba", "estado": "GO", "lat": -15.1617, "lng": -49.8048},
+  {"cidade": "Sanclerlândia", "estado": "GO", "lat": -16.197, "lng": -50.3124},
+  {"cidade": "Santa Bárbara de Goiás", "estado": "GO", "lat": -16.5714, "lng": -49.6954},
+  {"cidade": "Santa Cruz de Goiás", "estado": "GO", "lat": -17.3155, "lng": -48.4809},
+  {"cidade": "Santa Fé de Goiás", "estado": "GO", "lat": -15.7664, "lng": -51.1037},
+  {"cidade": "Santa Helena de Goiás", "estado": "GO", "lat": -17.8115, "lng": -50.5977},
+  {"cidade": "Santa Isabel", "estado": "GO", "lat": -15.2958, "lng": -49.4259},
+  {"cidade": "Santa Rita do Araguaia", "estado": "GO", "lat": -17.3269, "lng": -53.2012},
+  {"cidade": "Santa Rita do Novo Destino", "estado": "GO", "lat": -15.1351, "lng": -49.1203},
+  {"cidade": "Santa Rosa de Goiás", "estado": "GO", "lat": -16.084, "lng": -49.4953},
+  {"cidade": "Santa Tereza de Goiás", "estado": "GO", "lat": -13.7138, "lng": -49.0144},
+  {"cidade": "Santa Terezinha de Goiás", "estado": "GO", "lat": -14.4326, "lng": -49.7091},
+  {"cidade": "Santo Antônio da Barra", "estado": "GO", "lat": -17.5585, "lng": -50.6345},
+  {"cidade": "Santo Antônio de Goiás", "estado": "GO", "lat": -16.4815, "lng": -49.3096},
+  {"cidade": "Santo Antônio do Descoberto", "estado": "GO", "lat": -15.9412, "lng": -48.2578},
+  {"cidade": "Senador Canedo", "estado": "GO", "lat": -16.7084, "lng": -49.0914},
+  {"cidade": "Serranópolis", "estado": "GO", "lat": -18.3067, "lng": -51.9586},
+  {"cidade": "Silvânia", "estado": "GO", "lat": -16.66, "lng": -48.6083},
+  {"cidade": "Simolândia", "estado": "GO", "lat": -14.4644, "lng": -46.4847},
+  {"cidade": "São Domingos", "estado": "GO", "lat": -13.621, "lng": -46.7415},
+  {"cidade": "São Francisco de Goiás", "estado": "GO", "lat": -15.9256, "lng": -49.2605},
+  {"cidade": "São João d'Aliança", "estado": "GO", "lat": -14.7048, "lng": -47.5228},
+  {"cidade": "São João da Paraúna", "estado": "GO", "lat": -16.8126, "lng": -50.4092},
+  {"cidade": "São Luís de Montes Belos", "estado": "GO", "lat": -16.5211, "lng": -50.3726},
+  {"cidade": "São Luíz do Norte", "estado": "GO", "lat": -14.8608, "lng": -49.3285},
+  {"cidade": "São Miguel do Araguaia", "estado": "GO", "lat": -13.2731, "lng": -50.1634},
+  {"cidade": "São Miguel do Passa Quatro", "estado": "GO", "lat": -17.0582, "lng": -48.662},
+  {"cidade": "São Patrício", "estado": "GO", "lat": -15.35, "lng": -49.818},
+  {"cidade": "São Simão", "estado": "GO", "lat": -18.996, "lng": -50.547},
+  {"cidade": "Sítio d'Abadia", "estado": "GO", "lat": -14.7992, "lng": -46.2506},
+  {"cidade": "Taquaral de Goiás", "estado": "GO", "lat": -16.0521, "lng": -49.6039},
+  {"cidade": "Teresina de Goiás", "estado": "GO", "lat": -13.7801, "lng": -47.2659},
+  {"cidade": "Terezópolis de Goiás", "estado": "GO", "lat": -16.3945, "lng": -49.0797},
+  {"cidade": "Trindade", "estado": "GO", "lat": -16.6517, "lng": -49.4927},
+  {"cidade": "Trombas", "estado": "GO", "lat": -13.5079, "lng": -48.7417},
+  {"cidade": "Três Ranchos", "estado": "GO", "lat": -18.3539, "lng": -47.776},
+  {"cidade": "Turvelândia", "estado": "GO", "lat": -17.8502, "lng": -50.3024},
+  {"cidade": "Turvânia", "estado": "GO", "lat": -16.6125, "lng": -50.1369},
+  {"cidade": "Uirapuru", "estado": "GO", "lat": -14.2835, "lng": -49.9201},
+  {"cidade": "Uruana", "estado": "GO", "lat": -15.4993, "lng": -49.6861},
+  {"cidade": "Uruaçu", "estado": "GO", "lat": -14.5238, "lng": -49.1396},
+  {"cidade": "Urutaí", "estado": "GO", "lat": -17.4651, "lng": -48.2015},
+  {"cidade": "Valparaíso de Goiás", "estado": "GO", "lat": -16.0651, "lng": -47.9757},
+  {"cidade": "Varjão", "estado": "GO", "lat": -17.0471, "lng": -49.6312},
+  {"cidade": "Vianópolis", "estado": "GO", "lat": -16.7405, "lng": -48.5159},
+  {"cidade": "Vicentinópolis", "estado": "GO", "lat": -17.7322, "lng": -49.8047},
+  {"cidade": "Vila Boa", "estado": "GO", "lat": -15.0387, "lng": -47.052},
+  {"cidade": "Vila Propício", "estado": "GO", "lat": -15.4542, "lng": -48.8819},
+  {"cidade": "Água Fria de Goiás", "estado": "GO", "lat": -14.9778, "lng": -47.7823},
+  {"cidade": "Água Limpa", "estado": "GO", "lat": -18.0771, "lng": -48.7603},
+  {"cidade": "Águas Lindas de Goiás", "estado": "GO", "lat": -15.7617, "lng": -48.2816},
+  {"cidade": "Açailândia", "estado": "MA", "lat": -4.94714, "lng": -47.5004},
+  {"cidade": "Bacabal", "estado": "MA", "lat": -4.22447, "lng": -44.7832},
+  {"cidade": "Balsas", "estado": "MA", "lat": -7.53214, "lng": -46.0372},
+  {"cidade": "Caxias", "estado": "MA", "lat": -4.86505, "lng": -43.3617},
+  {"cidade": "Codó", "estado": "MA", "lat": -4.45562, "lng": -43.8924},
+  {"cidade": "Imperatriz", "estado": "MA", "lat": -5.51847, "lng": -47.4777},
+  {"cidade": "Santa Inês", "estado": "MA", "lat": -3.65112, "lng": -45.3774},
+  {"cidade": "São Luís", "estado": "MA", "lat": -2.53874, "lng": -44.2825},
+  {"cidade": "Timon", "estado": "MA", "lat": -5.09769, "lng": -42.8329},
+  {"cidade": "Araguari", "estado": "MG", "lat": -18.6456, "lng": -48.1934},
+  {"cidade": "Araxá", "estado": "MG", "lat": -19.5902, "lng": -46.9438},
+  {"cidade": "Belo Horizonte", "estado": "MG", "lat": -19.9102, "lng": -43.9266},
+  {"cidade": "Betim", "estado": "MG", "lat": -19.9668, "lng": -44.2008},
+  {"cidade": "Contagem", "estado": "MG", "lat": -19.9321, "lng": -44.0539},
+  {"cidade": "Divinópolis", "estado": "MG", "lat": -20.1446, "lng": -44.8912},
+  {"cidade": "Frutal", "estado": "MG", "lat": -20.0259, "lng": -48.9355},
+  {"cidade": "Ipatinga", "estado": "MG", "lat": -19.4703, "lng": -42.5476},
+  {"cidade": "Ituiutaba", "estado": "MG", "lat": -18.9772, "lng": -49.4639},
+  {"cidade": "Juiz de Fora", "estado": "MG", "lat": -21.7595, "lng": -43.3398},
+  {"cidade": "Monte Carmelo", "estado": "MG", "lat": -18.7302, "lng": -47.4912},
+  {"cidade": "Montes Claros", "estado": "MG", "lat": -16.7282, "lng": -43.8578},
+  {"cidade": "Patos de Minas", "estado": "MG", "lat": -18.5699, "lng": -46.5013},
+  {"cidade": "Patrocínio", "estado": "MG", "lat": -18.9379, "lng": -46.9934},
+  {"cidade": "Ribeirão das Neves", "estado": "MG", "lat": -19.7621, "lng": -44.0844},
+  {"cidade": "Sete Lagoas", "estado": "MG", "lat": -19.4569, "lng": -44.2413},
+  {"cidade": "Uberaba", "estado": "MG", "lat": -19.7472, "lng": -47.9381},
+  {"cidade": "Uberlândia", "estado": "MG", "lat": -18.9141, "lng": -48.2749},
+  {"cidade": "Aquidauana", "estado": "MS", "lat": -20.4666, "lng": -55.7868},
+  {"cidade": "Campo Grande", "estado": "MS", "lat": -20.4486, "lng": -54.6295},
+  {"cidade": "Corumbá", "estado": "MS", "lat": -19.0077, "lng": -57.651},
+  {"cidade": "Coxim", "estado": "MS", "lat": -18.5013, "lng": -54.751},
+  {"cidade": "Dourados", "estado": "MS", "lat": -22.2231, "lng": -54.812},
+  {"cidade": "Naviraí", "estado": "MS", "lat": -23.0618, "lng": -54.1995},
+  {"cidade": "Nova Andradina", "estado": "MS", "lat": -22.238, "lng": -53.3437},
+  {"cidade": "Ponta Porã", "estado": "MS", "lat": -22.5296, "lng": -55.7203},
+  {"cidade": "Três Lagoas", "estado": "MS", "lat": -20.7849, "lng": -51.7007},
+  {"cidade": "Barra do Garças", "estado": "MT", "lat": -15.8804, "lng": -52.264},
+  {"cidade": "Cuiabá", "estado": "MT", "lat": -15.601, "lng": -56.0974},
+  {"cidade": "Cáceres", "estado": "MT", "lat": -16.0764, "lng": -57.6818},
+  {"cidade": "Primavera do Leste", "estado": "MT", "lat": -15.544, "lng": -54.2811},
+  {"cidade": "Rondonópolis", "estado": "MT", "lat": -16.4673, "lng": -54.6372},
+  {"cidade": "Sinop", "estado": "MT", "lat": -11.8604, "lng": -55.5091},
+  {"cidade": "Sorriso", "estado": "MT", "lat": -12.5425, "lng": -55.7211},
+  {"cidade": "Tangará da Serra", "estado": "MT", "lat": -14.6229, "lng": -57.4933},
+  {"cidade": "Várzea Grande", "estado": "MT", "lat": -15.6458, "lng": -56.1322},
+  {"cidade": "Abaetetuba", "estado": "PA", "lat": -1.72183, "lng": -48.8788},
+  {"cidade": "Altamira", "estado": "PA", "lat": -3.20407, "lng": -52.21},
+  {"cidade": "Ananindeua", "estado": "PA", "lat": -1.36391, "lng": -48.3743},
+  {"cidade": "Belém", "estado": "PA", "lat": -1.4554, "lng": -48.4898},
+  {"cidade": "Cametá", "estado": "PA", "lat": -2.24295, "lng": -49.4979},
+  {"cidade": "Castanhal", "estado": "PA", "lat": -1.29797, "lng": -47.9167},
+  {"cidade": "Marabá", "estado": "PA", "lat": -5.38075, "lng": -49.1327},
+  {"cidade": "Parauapebas", "estado": "PA", "lat": -6.06781, "lng": -49.9037},
+  {"cidade": "Santarém", "estado": "PA", "lat": -2.43849, "lng": -54.6996},
+  {"cidade": "Tucuruí", "estado": "PA", "lat": -3.7657, "lng": -49.6773},
+  {"cidade": "Bayeux", "estado": "PB", "lat": -7.1238, "lng": -34.9293},
+  {"cidade": "Cabedelo", "estado": "PB", "lat": -6.98731, "lng": -34.8284},
+  {"cidade": "Campina Grande", "estado": "PB", "lat": -7.22196, "lng": -35.8731},
+  {"cidade": "Guarabira", "estado": "PB", "lat": -6.85064, "lng": -35.485},
+  {"cidade": "João Pessoa", "estado": "PB", "lat": -7.11509, "lng": -34.8641},
+  {"cidade": "Patos", "estado": "PB", "lat": -7.01743, "lng": -37.2747},
+  {"cidade": "Santa Rita", "estado": "PB", "lat": -7.11724, "lng": -34.9753},
+  {"cidade": "Sousa", "estado": "PB", "lat": -6.75148, "lng": -38.2311},
+  {"cidade": "Cabo de Santo Agostinho", "estado": "PE", "lat": -8.28218, "lng": -35.0253},
+  {"cidade": "Camaragibe", "estado": "PE", "lat": -8.02351, "lng": -34.9782},
+  {"cidade": "Caruaru", "estado": "PE", "lat": -8.28455, "lng": -35.9699},
+  {"cidade": "Garanhuns", "estado": "PE", "lat": -8.88243, "lng": -36.4966},
+  {"cidade": "Jaboatão dos Guararapes", "estado": "PE", "lat": -8.11298, "lng": -35.015},
+  {"cidade": "Olinda", "estado": "PE", "lat": -8.01017, "lng": -34.8545},
+  {"cidade": "Paulista", "estado": "PE", "lat": -7.93401, "lng": -34.8684},
+  {"cidade": "Petrolina", "estado": "PE", "lat": -9.38866, "lng": -40.5027},
+  {"cidade": "Recife", "estado": "PE", "lat": -8.04666, "lng": -34.8771},
+  {"cidade": "Barras", "estado": "PI", "lat": -4.24468, "lng": -42.2922},
+  {"cidade": "Campo Maior", "estado": "PI", "lat": -4.8217, "lng": -42.1641},
+  {"cidade": "Floriano", "estado": "PI", "lat": -6.77182, "lng": -43.0241},
+  {"cidade": "Parnaíba", "estado": "PI", "lat": -2.90585, "lng": -41.7754},
+  {"cidade": "Picos", "estado": "PI", "lat": -7.07721, "lng": -41.467},
+  {"cidade": "Piripiri", "estado": "PI", "lat": -4.27157, "lng": -41.7716},
+  {"cidade": "Teresina", "estado": "PI", "lat": -5.09194, "lng": -42.8034},
+  {"cidade": "União", "estado": "PI", "lat": -4.58571, "lng": -42.8583},
+  {"cidade": "Cascavel", "estado": "PR", "lat": -24.9573, "lng": -53.459},
+  {"cidade": "Colombo", "estado": "PR", "lat": -25.2925, "lng": -49.2262},
+  {"cidade": "Curitiba", "estado": "PR", "lat": -25.4195, "lng": -49.2646},
+  {"cidade": "Foz do Iguaçu", "estado": "PR", "lat": -25.5427, "lng": -54.5827},
+  {"cidade": "Guarapuava", "estado": "PR", "lat": -25.3902, "lng": -51.4623},
+  {"cidade": "Londrina", "estado": "PR", "lat": -23.304, "lng": -51.1691},
+  {"cidade": "Maringá", "estado": "PR", "lat": -23.4205, "lng": -51.9333},
+  {"cidade": "Paranaguá", "estado": "PR", "lat": -25.5161, "lng": -48.5225},
+  {"cidade": "Ponta Grossa", "estado": "PR", "lat": -25.0916, "lng": -50.1668},
+  {"cidade": "São José dos Pinhais", "estado": "PR", "lat": -25.5313, "lng": -49.2031},
+  {"cidade": "Belford Roxo", "estado": "RJ", "lat": -22.764, "lng": -43.3992},
+  {"cidade": "Campos dos Goytacazes", "estado": "RJ", "lat": -21.7622, "lng": -41.3181},
+  {"cidade": "Duque de Caxias", "estado": "RJ", "lat": -22.7858, "lng": -43.3049},
+  {"cidade": "Macaé", "estado": "RJ", "lat": -22.3768, "lng": -41.7848},
+  {"cidade": "Niterói", "estado": "RJ", "lat": -22.8832, "lng": -43.1034},
+  {"cidade": "Nova Iguaçu", "estado": "RJ", "lat": -22.7556, "lng": -43.4603},
+  {"cidade": "Petrópolis", "estado": "RJ", "lat": -22.52, "lng": -43.1926},
+  {"cidade": "Rio de Janeiro", "estado": "RJ", "lat": -22.9129, "lng": -43.2003},
+  {"cidade": "São Gonçalo", "estado": "RJ", "lat": -22.8268, "lng": -43.0634},
+  {"cidade": "Volta Redonda", "estado": "RJ", "lat": -22.5202, "lng": -44.0996},
+  {"cidade": "Açu", "estado": "RN", "lat": -5.58362, "lng": -36.914},
+  {"cidade": "Caicó", "estado": "RN", "lat": -6.45441, "lng": -37.1067},
+  {"cidade": "Ceará-Mirim", "estado": "RN", "lat": -5.64323, "lng": -35.4247},
+  {"cidade": "Currais Novos", "estado": "RN", "lat": -6.25484, "lng": -36.5146},
+  {"cidade": "Mossoró", "estado": "RN", "lat": -5.18374, "lng": -37.3474},
+  {"cidade": "Natal", "estado": "RN", "lat": -5.79357, "lng": -35.1986},
+  {"cidade": "Parnamirim", "estado": "RN", "lat": -5.91116, "lng": -35.271},
+  {"cidade": "São Gonçalo do Amarante", "estado": "RN", "lat": -5.79068, "lng": -35.3257},
+  {"cidade": "Ariquemes", "estado": "RO", "lat": -9.90571, "lng": -63.0325},
+  {"cidade": "Cacoal", "estado": "RO", "lat": -11.4343, "lng": -61.4562},
+  {"cidade": "Guajará-Mirim", "estado": "RO", "lat": -10.7889, "lng": -65.3296},
+  {"cidade": "Jaru", "estado": "RO", "lat": -10.4318, "lng": -62.4788},
+  {"cidade": "Ji-Paraná", "estado": "RO", "lat": -10.8777, "lng": -61.9322},
+  {"cidade": "Porto Velho", "estado": "RO", "lat": -8.76077, "lng": -63.8999},
+  {"cidade": "Rolim de Moura", "estado": "RO", "lat": -11.7271, "lng": -61.7714},
+  {"cidade": "Vilhena", "estado": "RO", "lat": -12.7502, "lng": -60.1488},
+  {"cidade": "Alto Alegre", "estado": "RR", "lat": 2.98858, "lng": -61.3072},
+  {"cidade": "Boa Vista", "estado": "RR", "lat": 2.82384, "lng": -60.6753},
+  {"cidade": "Bonfim", "estado": "RR", "lat": 3.36161, "lng": -59.8333},
+  {"cidade": "Cantá", "estado": "RR", "lat": 2.60994, "lng": -60.6058},
+  {"cidade": "Caracaraí", "estado": "RR", "lat": 1.82766, "lng": -61.1304},
+  {"cidade": "Mucajaí", "estado": "RR", "lat": 2.43998, "lng": -60.9096},
+  {"cidade": "Rorainópolis", "estado": "RR", "lat": 0.939956, "lng": -60.4389},
+  {"cidade": "Canoas", "estado": "RS", "lat": -29.9128, "lng": -51.1857},
+  {"cidade": "Caxias do Sul", "estado": "RS", "lat": -29.1629, "lng": -51.1792},
+  {"cidade": "Gravataí", "estado": "RS", "lat": -29.9413, "lng": -50.9869},
+  {"cidade": "Novo Hamburgo", "estado": "RS", "lat": -29.6875, "lng": -51.1328},
+  {"cidade": "Passo Fundo", "estado": "RS", "lat": -28.2576, "lng": -52.4091},
+  {"cidade": "Pelotas", "estado": "RS", "lat": -31.7649, "lng": -52.3371},
+  {"cidade": "Porto Alegre", "estado": "RS", "lat": -30.0318, "lng": -51.2065},
+  {"cidade": "Santa Maria", "estado": "RS", "lat": -29.6868, "lng": -53.8149},
+  {"cidade": "São Leopoldo", "estado": "RS", "lat": -29.7545, "lng": -51.1498},
+  {"cidade": "Viamão", "estado": "RS", "lat": -30.0819, "lng": -51.0194},
+  {"cidade": "Blumenau", "estado": "SC", "lat": -26.9155, "lng": -49.0709},
+  {"cidade": "Chapecó", "estado": "SC", "lat": -27.1004, "lng": -52.6152},
+  {"cidade": "Criciúma", "estado": "SC", "lat": -28.6723, "lng": -49.3729},
+  {"cidade": "Florianópolis", "estado": "SC", "lat": -27.5945, "lng": -48.5477},
+  {"cidade": "Itajaí", "estado": "SC", "lat": -26.9101, "lng": -48.6705},
+  {"cidade": "Joinville", "estado": "SC", "lat": -26.3045, "lng": -48.8487},
+  {"cidade": "Lages", "estado": "SC", "lat": -27.815, "lng": -50.3259},
+  {"cidade": "Palhoça", "estado": "SC", "lat": -27.6455, "lng": -48.6697},
+  {"cidade": "São José", "estado": "SC", "lat": -27.6136, "lng": -48.6366},
+  {"cidade": "Aracaju", "estado": "SE", "lat": -10.9091, "lng": -37.0677},
+  {"cidade": "Estância", "estado": "SE", "lat": -11.2659, "lng": -37.4484},
+  {"cidade": "Itabaiana", "estado": "SE", "lat": -10.6826, "lng": -37.4273},
+  {"cidade": "Lagarto", "estado": "SE", "lat": -10.9136, "lng": -37.6689},
+  {"cidade": "Nossa Senhora do Socorro", "estado": "SE", "lat": -10.8468, "lng": -37.1231},
+  {"cidade": "Propriá", "estado": "SE", "lat": -10.2138, "lng": -36.8442},
+  {"cidade": "São Cristóvão", "estado": "SE", "lat": -11.0084, "lng": -37.2044},
+  {"cidade": "Tobias Barreto", "estado": "SE", "lat": -11.1798, "lng": -37.9995},
+  {"cidade": "Barueri", "estado": "SP", "lat": -23.5057, "lng": -46.879},
+  {"cidade": "Campinas", "estado": "SP", "lat": -22.9053, "lng": -47.0659},
+  {"cidade": "Guarulhos", "estado": "SP", "lat": -23.4538, "lng": -46.5333},
+  {"cidade": "Osasco", "estado": "SP", "lat": -23.5324, "lng": -46.7916},
+  {"cidade": "Ribeirão Preto", "estado": "SP", "lat": -21.1699, "lng": -47.8099},
+  {"cidade": "Santo André", "estado": "SP", "lat": -23.6737, "lng": -46.5432},
+  {"cidade": "Santos", "estado": "SP", "lat": -23.9535, "lng": -46.335},
+  {"cidade": "Sorocaba", "estado": "SP", "lat": -23.4969, "lng": -47.4451},
+  {"cidade": "São Bernardo do Campo", "estado": "SP", "lat": -23.6914, "lng": -46.5646},
+  {"cidade": "São Caetano do Sul", "estado": "SP", "lat": -23.6229, "lng": -46.5548},
+  {"cidade": "São José dos Campos", "estado": "SP", "lat": -23.1896, "lng": -45.8841},
+  {"cidade": "São Paulo", "estado": "SP", "lat": -23.5329, "lng": -46.6395},
+  {"cidade": "Araguaína", "estado": "TO", "lat": -7.19238, "lng": -48.2044},
+  {"cidade": "Colinas do Tocantins", "estado": "TO", "lat": -8.05764, "lng": -48.4757},
+  {"cidade": "Formoso do Araguaia", "estado": "TO", "lat": -11.7976, "lng": -49.5316},
+  {"cidade": "Guaraí", "estado": "TO", "lat": -8.83543, "lng": -48.5114},
+  {"cidade": "Gurupi", "estado": "TO", "lat": -11.7279, "lng": -49.068},
+  {"cidade": "Palmas", "estado": "TO", "lat": -10.24, "lng": -48.3558},
+  {"cidade": "Paraíso do Tocantins", "estado": "TO", "lat": -10.175, "lng": -48.8823},
+  {"cidade": "Porto Nacional", "estado": "TO", "lat": -10.7027, "lng": -48.408}
 ]

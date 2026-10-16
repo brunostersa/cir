@@ -7,9 +7,10 @@ import ClientLogos from '../../../components/ClientLogos'
 import Favicon from '../../../components/Favicon'
 import WhatsAppLink from '../../../components/WhatsAppLink'
 import cidades from '../../../cidades.json'
+import destaque from '../../../data/cidadesDestaque.json'
 import Head from 'next/head'
 import { normalizeText } from '../../../utils/normalize'
-import { SITE_URL, UF_NOMES, organization, serviceSchema, breadcrumbSchema, graph } from '../../../lib/schema'
+import { SITE_URL, UF_NOMES, emEstado, deEstado, organization, serviceSchema, breadcrumbSchema, graph } from '../../../lib/schema'
 
 export async function getStaticPaths() {
   const estados = [...new Set(cidades.map(c => c.estado))]
@@ -29,31 +30,39 @@ export async function getStaticProps({ params }) {
     };
   }
   
+  // cidades com mais impressões no Search Console aparecem em destaque
+  const slugsDestaque = destaque.porEstado[estado] || [];
+  const cidadesDestaque = slugsDestaque
+    .map(slug => cidadesDoEstado.find(c => normalizeText(c.cidade) === slug))
+    .filter(Boolean)
+    .map(c => ({ cidade: c.cidade, estado: c.estado }));
+
   return {
     props: {
       estado,
-      cidades: cidadesDoEstado
+      cidades: cidadesDoEstado.map(c => ({ cidade: c.cidade, estado: c.estado })),
+      cidadesDestaque
     }
   };
 }
 
-export default function GraficaEstado({ estado, cidades }) {
-  const pageTitle = `Gráfica em ${estado} - Embalagens e Sacolas Personalizadas | CIR Gráfica`;
-  const pageDescription = `Serviços de gráfica em ${estado}. Embalagens e sacolas personalizadas, brindes personalizados e comunicação visual em todas as cidades do estado. CIR Gráfica - Qualidade e confiança.`;
+export default function GraficaEstado({ estado, cidades, cidadesDestaque }) {
+  const nomeEstado = UF_NOMES[estado] || estado;
+  const pageTitle = `Gráfica ${emEstado(estado)} (${estado}): Embalagens e Sacolas Personalizadas | CIR`;
+  const pageDescription = `Gráfica online para empresas ${deEstado(estado)}: embalagens, sacolas, cartões e materiais impressos produzidos em Goiânia e enviados para ${cidades.length} cidades do estado. Orçamento em até 2 horas.`;
   const canonicalUrl = `https://cidades.cirgrafica.com.br/grafica/estado/${estado.toLowerCase()}`;
   
-  const nomeEstado = UF_NOMES[estado] || estado;
   const schemaData = graph(
     organization,
     serviceSchema({
-      name: `Gráfica em ${nomeEstado}`,
-      description: `Embalagens, sacolas e materiais impressos produzidos pela CIR Gráfica em Goiânia e enviados para cidades de ${nomeEstado}. Atendimento online.`,
+      name: `Gráfica ${emEstado(estado)}`,
+      description: `Embalagens, sacolas e materiais impressos produzidos pela CIR Gráfica em Goiânia e enviados para cidades ${deEstado(estado)}. Atendimento online.`,
       url: canonicalUrl,
       areaServed: { "@type": "State", "name": nomeEstado, "addressCountry": "BR" }
     }),
     breadcrumbSchema([
       { name: 'Início', url: `${SITE_URL}/` },
-      { name: `Gráfica em ${nomeEstado}`, url: canonicalUrl }
+      { name: `Gráfica ${emEstado(estado)}`, url: canonicalUrl }
     ])
   );
 
@@ -62,7 +71,7 @@ export default function GraficaEstado({ estado, cidades }) {
       <Head>
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <meta name="keywords" content={`gráfica ${estado}, embalagens personalizadas ${estado}, sacolas personalizadas ${estado}, brindes personalizados ${estado}, comunicação visual ${estado}`} />
+        <meta name="keywords" content={`gráfica ${nomeEstado}, embalagens personalizadas ${nomeEstado}, sacolas personalizadas ${nomeEstado}, brindes personalizados ${nomeEstado}`} />
         <meta name="author" content="CIR Gráfica" />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={canonicalUrl} />
@@ -79,7 +88,7 @@ export default function GraficaEstado({ estado, cidades }) {
         <meta property="twitter:description" content={pageDescription} />
         <meta property="twitter:image" content="https://www.cirgrafica.com.br/og-image.jpg" />
         <meta name="geo.region" content={`BR-${estado}`} />
-        <meta name="geo.placename" content={estado} />
+        <meta name="geo.placename" content={nomeEstado} />
         <meta name="geo.position" content="-16.6864;-49.2653" />
         <meta name="ICBM" content="-16.6864, -49.2653" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }} />
@@ -90,19 +99,44 @@ export default function GraficaEstado({ estado, cidades }) {
 
       {/* Hero */}
       <div className="cp-hero">
-        <h1 className="cp-h1">Gráfica em <em>{estado}</em></h1>
+        <h1 className="cp-h1">Gráfica {emEstado(estado).split(' ')[0]} <em>{nomeEstado}</em></h1>
+        <p className="cp-answer">
+          A <strong>CIR Gráfica</strong> (CIRGRAFICA E EDITORA LTDA, desde 1999) tem sede e produção própria em
+          Goiânia (GO) e atende empresas de {cidades.length} cidades {deEstado(estado)} 100% online. O pedido é feito por
+          WhatsApp, e-mail ou formulário, o orçamento sai em até 2 horas e o material pronto é enviado para a sua cidade.
+          O prazo de entrega para cada região é informado pela equipe no orçamento.
+        </p>
         <p className="cp-intro cir-reveal cir-reveal--d2">
-          Serviços de gráfica e embalagens personalizadas em todas as cidades de {estado}.
-          Escolha sua cidade para ver nossos serviços específicos.
+          Embalagens, sacolas, cartões de visita e materiais institucionais, em impressão digital para pequenas
+          tiragens e offset para grandes. Escolha sua cidade abaixo.
         </p>
       </div>
 
       <ClientLogos />
 
+      {cidades.length > 12 && cidadesDestaque.length > 0 && (
+        <div className="cir-section">
+          <span className="cir-s-tag cir-reveal">Mais procuradas</span>
+          <h2 className="cp-h2 cir-reveal cir-reveal--d1">Cidades mais procuradas {emEstado(estado)}</h2>
+          <div className="ep-cities-grid cir-reveal cir-reveal--d1">
+            {cidadesDestaque.map((cidade, index) => (
+              <a
+                key={index}
+                href={`/grafica/${cidade.estado.toLowerCase()}/${normalizeText(cidade.cidade)}`}
+                className="ep-city-link"
+              >
+                <span>Gráfica em {cidade.cidade}</span>
+                <span className="ep-city-arrow">→</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
+
       {/* Grid de cidades */}
       <div className="cir-section cir-section--light">
         <span className="cir-s-tag cir-reveal">Cidades atendidas</span>
-        <h2 className="cp-h2 cir-reveal cir-reveal--d1">{cidades.length} cidades em {estado}</h2>
+        <h2 className="cp-h2 cir-reveal cir-reveal--d1">{cidades.length} cidades atendidas {emEstado(estado)}</h2>
         <div className="ep-cities-grid cir-reveal cir-reveal--d1">
           {cidades.map((cidade, index) => (
             <a
@@ -155,7 +189,7 @@ export default function GraficaEstado({ estado, cidades }) {
 
       {/* CTA */}
       <div className="cp-cta">
-        <h2>Precisa de serviços de gráfica em {estado}?</h2>
+        <h2>Precisa de serviços de gráfica {emEstado(estado)}?</h2>
         <p>Entre em contato conosco e solicite seu orçamento gratuito!</p>
         <div className="cp-cta-btns">
           <WhatsAppLink message="Olá! Gostaria de mais informações sobre serviços de gráfica." source="cta_final_estado_orcamento" estado={estado} className="btn-primary">Solicitar Orçamento</WhatsAppLink>
