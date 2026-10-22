@@ -89,7 +89,7 @@ export default function ServicosHub({ servicos }) {
         </p>
         <div className="cir-reveal cir-reveal--d1" style={{ marginTop: '1.5rem' }}>
           <WhatsAppLink
-            message="Olá! Gostaria de um orçamento para um serviço gráfico"
+            message="Olá! Acessei o site e gostaria de um orçamento para um serviço gráfico"
             source="servicos_intro"
             className="cir-btn cir-btn--fill"
           >
@@ -126,7 +126,7 @@ export default function ServicosHub({ servicos }) {
         <h2>Não sabe qual serviço escolher?</h2>
         <p>Conversar com nossos especialistas é grátis. Eles ajudam você a encontrar a melhor solução para seu projeto.</p>
         <div className="cp-cta-btns">
-          <WhatsAppLink message="Olá! Não sei qual serviço escolher, pode me ajudar?" source="servicos_hub_cta" className="btn-primary">
+          <WhatsAppLink message="Olá! Acessei o site e não sei qual serviço escolher, pode me ajudar?" source="servicos_hub_cta" className="btn-primary">
             Fale com um Especialista
           </WhatsAppLink>
         </div>

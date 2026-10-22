@@ -222,7 +222,7 @@ export default function AcabamentoPage({ acabamento, outrosAcabamentos, servicos
         <h2>Transforme sua Marca com {acabamento.nome}</h2>
         <p>Solicite um orçamento sem compromisso e descubra como este acabamento pode elevar o valor percebido de seus materiais gráficos.</p>
         <div className="cp-cta-btns">
-          <WhatsAppLink message={`Olá! Gostaria de um orçamento para ${acabamento.nome}`} source={`acabamento_${acabamento.id}`} className="btn-primary">
+          <WhatsAppLink message={`Olá! Acessei o site e gostaria de um orçamento para ${acabamento.nome}`} source={`acabamento_${acabamento.id}`} className="btn-primary">
             Solicitar Orçamento
           </WhatsAppLink>
         </div>

@@ -141,7 +141,7 @@ export default function Portfolio() {
             {error && <p className="pf-error">{error}</p>}
           </form>
           <WhatsAppLink
-            message="Olá! vim pelo site e gostaria de agendar uma visita com um especialista."
+            message="Olá! Acessei o site e gostaria de agendar uma visita com um especialista."
             source="portfolio_agendar_visita"
             className="pf-alt-link"
           >

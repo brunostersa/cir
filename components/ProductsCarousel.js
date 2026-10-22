@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import WhatsAppLink from './WhatsAppLink'
 
-const WA_MESSAGE = 'Olá! vim pelo site e gostaria de solicitar um orçamento'
+const WA_MESSAGE = 'Olá! Acessei o site e gostaria de solicitar um orçamento'
 
 const PRODUCTS = [
   {
@@ -107,7 +107,7 @@ export default function ProductsCarousel() {
         {PRODUCTS.map((p, i) => (
           <WhatsAppLink
             key={i}
-            message={`Olá! vim pelo site e gostaria de solicitar um orçamento para ${p.name}`}
+            message={`Olá! Acessei o site e gostaria de solicitar um orçamento para ${p.name}`}
             source="products_carousel_card"
             className="pc-card cir-reveal"
             style={{ animationDelay: `${i * 0.06}s` }}

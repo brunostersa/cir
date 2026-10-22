@@ -1,6 +1,6 @@
 import WhatsAppLink from './WhatsAppLink'
 
-const WA_MESSAGE = 'Olá! vim pelo site gostaria de mais informações!'
+const WA_MESSAGE = 'Olá! Acessei o site e gostaria de mais informações!'
 
 export default function Header() {
   return (

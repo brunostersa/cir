@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import WhatsAppLink from './WhatsAppLink'
 
-const WA_MESSAGE = 'Olá! vim pelo site gostaria de mais informações!'
+const WA_MESSAGE = 'Olá! Acessei o site e gostaria de mais informações!'
 
 export default function Footer() {
   return (

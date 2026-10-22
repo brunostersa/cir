@@ -3,7 +3,7 @@ import { useState, useEffect, useRef } from 'react'
 import WhatsAppLink from '../components/WhatsAppLink'
 import Favicon from '../components/Favicon'
 
-const WA_MESSAGE = 'Olá! vim pelo site e quero saber sobre a Consultoria Gráfica CIR'
+const WA_MESSAGE = 'Olá! Acessei o site e quero saber sobre a Consultoria Gráfica CIR'
 
 const HERO_SLIDES = [
   { src: '/conceituais/materiais-graficos-impressao34.jpeg', alt: 'Embalagens premium com hot stamping produzidas pela CIR Gráfica' },

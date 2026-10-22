@@ -108,7 +108,7 @@ export default function Orcamento() {
   const cidade = typeof router.query.cidade === 'string' ? router.query.cidade : null
   const estado = typeof router.query.estado === 'string' ? router.query.estado : null
   const origem = typeof router.query.origem === 'string' ? router.query.origem : null
-  const ctaMessage = typeof router.query.message === 'string' ? router.query.message : 'Gostaria de um orçamento para meus materiais gráficos.'
+  const ctaMessage = typeof router.query.message === 'string' ? router.query.message : 'Acessei o site e gostaria de um orçamento para meus materiais gráficos.'
 
   const step = STEPS[stepIndex]
   const goBack = () => setStepIndex((i) => Math.max(0, i - 1))
@@ -136,7 +136,7 @@ export default function Orcamento() {
 
     const { destino, phone: targetPhone } = resolveDestino(quiz)
     const summaryText = getQuizSummaryItems(quiz).map((i) => `${i.label}: ${i.value}`).join('\n')
-    const finalMessage = `Olá! Meu nome é ${name.trim()}. ${ctaMessage}\n\n${summaryText}`
+    const finalMessage = `Olá! Meu nome é ${name.trim()}. ${ctaMessage.replace(/^Olá!\s*/i, '')}\n\n${summaryText}`
     const link = `https://api.whatsapp.com/send?phone=${targetPhone}&text=${encodeURIComponent(finalMessage)}`
 
     logLead({

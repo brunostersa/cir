@@ -23,7 +23,7 @@ export default function NotFound() {
         </p>
         <div className="nf-actions">
           <a href="/" className="cir-btn cir-btn--fill">Ir para o início</a>
-          <WhatsAppLink message="Olá! vim pelo site gostaria de mais informações!" source="404_page" className="cir-btn cir-btn--outline">
+          <WhatsAppLink message="Olá! Acessei o site e gostaria de mais informações!" source="404_page" className="cir-btn cir-btn--outline">
             Falar pelo WhatsApp
           </WhatsAppLink>
         </div>

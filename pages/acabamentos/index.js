@@ -193,7 +193,7 @@ export default function AcabamentosHub({ acabamentos }) {
         <h2>Transforme Seus Materiais Gráficos</h2>
         <p>Não sabe qual acabamento escolher? Converse com nossos especialistas.</p>
         <div className="cp-cta-btns">
-          <WhatsAppLink message="Olá! Gostaria de saber mais sobre os acabamentos gráficos" source="acabamentos_hub_cta" className="btn-primary">
+          <WhatsAppLink message="Olá! Acessei o site e gostaria de saber mais sobre os acabamentos gráficos" source="acabamentos_hub_cta" className="btn-primary">
             Solicitar Consultoria
           </WhatsAppLink>
         </div>

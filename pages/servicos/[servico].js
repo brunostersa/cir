@@ -212,7 +212,7 @@ export default function ServicoPage({ servico, outrosServicos, acabamentosRecome
         <h2>Solicite um Orçamento para {servico.nome}</h2>
         <p>Envie suas especificações e receba uma proposta personalizada em até 2 horas.</p>
         <div className="cp-cta-btns">
-          <WhatsAppLink message={`Olá! Gostaria de um orçamento para ${servico.nome}`} source={`servico_${servico.id}`} className="btn-primary">
+          <WhatsAppLink message={`Olá! Acessei o site e gostaria de um orçamento para ${servico.nome}`} source={`servico_${servico.id}`} className="btn-primary">
             Solicitar Orçamento
           </WhatsAppLink>
         </div>

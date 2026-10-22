@@ -69,7 +69,7 @@ export default function LeadPopup({ cidade, estado }) {
       return
     }
 
-    const finalMessage = `Olá! Meu nome é ${name.trim()}. Sou de ${cidade} e quero aproveitar o orçamento gratuito para meu projeto.`
+    const finalMessage = `Olá! Meu nome é ${name.trim()}. Acessei o site, sou de ${cidade} e quero aproveitar o orçamento gratuito para meu projeto.`
 
     logLead({
       phone: PHONE,
