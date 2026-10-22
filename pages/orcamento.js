@@ -107,6 +107,7 @@ export default function Orcamento() {
   const source = typeof router.query.source === 'string' ? router.query.source : 'orcamento_page'
   const cidade = typeof router.query.cidade === 'string' ? router.query.cidade : null
   const estado = typeof router.query.estado === 'string' ? router.query.estado : null
+  const origem = typeof router.query.origem === 'string' ? router.query.origem : null
   const ctaMessage = typeof router.query.message === 'string' ? router.query.message : 'Gostaria de um orçamento para meus materiais gráficos.'
 
   const step = STEPS[stepIndex]
@@ -144,6 +145,7 @@ export default function Orcamento() {
       source,
       cidade,
       estado,
+      origem,
       customer_name: name.trim(),
       customer_phone: digits,
       quiz_tipo_produto: quiz.tipo_produto,

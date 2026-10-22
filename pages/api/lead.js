@@ -11,6 +11,12 @@ function getClientIp(req) {
   return req.socket?.remoteAddress || 'unknown'
 }
 
+// Só caminhos internos curtos ("/grafica/pe/petrolina") — o valor vem da URL
+// e não pode virar porta para gravar texto arbitrário.
+function validOrigem(v) {
+  return typeof v === 'string' && v.length <= 200 && /^\/[a-z0-9/_-]*$/i.test(v)
+}
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST')
@@ -29,7 +35,7 @@ export default async function handler(req, res) {
   }
 
   const {
-    phone, message, source, cidade, estado, page_url, referrer, customer_name, customer_phone,
+    phone, message, source, cidade, estado, origem, page_url, referrer, customer_name, customer_phone,
     customer_email, customer_company,
     utm_source, utm_medium, utm_campaign, utm_term, utm_content,
     quiz_tipo_produto, quiz_quantidade, quiz_arte_pronta, quiz_acabamento, quiz_prazo, quiz_investimento, destino,
@@ -82,6 +88,9 @@ export default async function handler(req, res) {
     quiz_prazo: quiz_prazo || null,
     quiz_investimento: quiz_investimento || null,
     destino: destino || null,
+    // Página de onde a pessoa clicou para ir ao /orcamento (WhatsAppLink).
+    // Vai em extra — o campo padrão do hub para dados específicos de cada site.
+    extra: validOrigem(origem) ? { origem } : {},
   })
 
   if (error) {
