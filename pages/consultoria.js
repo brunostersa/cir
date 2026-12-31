@@ -2,6 +2,7 @@ import Head from 'next/head'
 import { useState, useEffect, useRef } from 'react'
 import WhatsAppLink from '../components/WhatsAppLink'
 import Favicon from '../components/Favicon'
+import { propsFoto } from '../lib/imagens'
 
 const WA_MESSAGE = 'Olá! Acessei o site e quero saber sobre a Consultoria Gráfica CIR'
 
@@ -402,7 +403,7 @@ export default function Consultoria() {
         </div>
         <div className="hero-right">
           {slides.map((slide, i) => (
-            <img key={i} src={slide.src} alt={slide.alt} className={`hero-slide ${slideIdx === i ? 'active' : ''}`} />
+            <img key={i} {...propsFoto(slide.src, '(max-width: 960px) 100vw, max(50vw, 150vh)', { prioridade: i === 0 })} alt={slide.alt} className={`hero-slide ${slideIdx === i ? 'active' : ''}`} />
           ))}
           <div className="hero-dots">
             {slides.map((_, i) => (
@@ -509,7 +510,7 @@ export default function Consultoria() {
 
       {/* Image break */}
       <div className="img-break reveal">
-        <img src="/conceituais/materiais-graficos-impressao28.jpeg" alt="" />
+        <img {...propsFoto('/conceituais/materiais-graficos-impressao28.jpeg', 'max(100vw, 90vh)')} alt="" />
         <span className="img-break-caption">Produção própria · Goiânia, GO</span>
       </div>
 
@@ -537,7 +538,7 @@ export default function Consultoria() {
       <div className="gallery reveal">
         {GALLERY.map((src, i) => (
           <div key={i} className="gallery-cell">
-            <img src={src} alt="" />
+            <img {...propsFoto(src, '(max-width: 960px) max(33vw, 220px), 660px')} alt="" />
           </div>
         ))}
       </div>

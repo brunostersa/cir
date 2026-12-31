@@ -20,6 +20,7 @@ import Head from 'next/head'
 import { normalizeText } from '../../../utils/normalize'
 import { getCityHeroImage } from '../../../lib/cityHeroImage'
 import { SITE_URL, UF_NOMES, emEstado, organization, serviceSchema, breadcrumbSchema, faqSchema, graph } from '../../../lib/schema'
+import { propsFoto } from '../../../lib/imagens'
 
 export async function getStaticPaths() {
   const paths = cidades.map(c => ({
@@ -189,7 +190,7 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
 
       {/* Imagem */}
       <img
-        src={heroImage}
+        {...propsFoto(heroImage, 'max(100vw, 720px)', { prioridade: true })}
         alt={`Materiais gráficos personalizados em ${cidade}, ${estado} — CIR Gráfica`}
         className="cp-hero-img"
       />
@@ -232,7 +233,7 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
         </p>
         <div className="cp-services-grid">
           <div className="cp-service">
-            <img src="/galeria/embalagem-produto.png" alt={`Embalagem personalizada para empresas de ${cidade}`} className="cp-service-img" loading="lazy" />
+            <img {...propsFoto('/galeria/embalagem-produto.png')} alt={`Embalagem personalizada para empresas de ${cidade}`} className="cp-service-img" />
             <h3>Embalagens personalizadas em {cidade}</h3>
             <p>Caixas, embalagens de presente e de envio para e-commerce, alimentos, cosméticos e lojas, com a identidade da sua marca.</p>
             <ul>
@@ -246,7 +247,7 @@ export default function GraficaCidade({ cidade, estado, cidadesProximas, content
             </WhatsAppLink>
           </div>
           <div className="cp-service">
-            <img src="/galeria/sacola-com-marca.png" alt={`Sacola personalizada com marca para lojas de ${cidade}`} className="cp-service-img" loading="lazy" />
+            <img {...propsFoto('/galeria/sacola-com-marca.png')} alt={`Sacola personalizada com marca para lojas de ${cidade}`} className="cp-service-img" />
             <h3>Sacolas personalizadas em {cidade}</h3>
             <p>Sacolas de papel com a sua marca para lojas, eventos e presentes, com alça e acabamento à escolha.</p>
             <ul>

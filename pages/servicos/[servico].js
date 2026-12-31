@@ -6,6 +6,7 @@ import servicos from '../../data/servicos.json'
 import acabamentos from '../../data/acabamentos.json'
 import Head from 'next/head'
 import Link from 'next/link'
+import { propsFoto } from '../../lib/imagens'
 
 export async function getStaticPaths() {
   const paths = servicos.map(svc => ({
@@ -99,7 +100,7 @@ export default function ServicoPage({ servico, outrosServicos, acabamentosRecome
 
       {/* Imagem destaque */}
       <figure className="cp-figure">
-        <img src={servico.img} alt={`Exemplo de ${servico.nome}`} />
+        <img {...propsFoto(servico.img, '100vw', { prioridade: true })} alt={`Exemplo de ${servico.nome}`} />
         <figcaption>{servico.nome} — CIR Gráfica</figcaption>
       </figure>
 
@@ -179,7 +180,7 @@ export default function ServicoPage({ servico, outrosServicos, acabamentosRecome
               <div className="cp-item-grid cir-reveal cir-reveal--d1">
                 {acabamentosRecomendados.map(ac => (
                   <Link key={ac.id} href={`/acabamentos/${ac.id}`} className="cp-item-card">
-                    <img className="cp-item-img" src={ac.img} alt={ac.nome} />
+                    <img className="cp-item-img" {...propsFoto(ac.img)} alt={ac.nome} />
                     <div className="cp-item-body">
                       <span className="cp-item-tag">{ac.tagline}</span>
                       <h3 className="cp-item-title">{ac.nome}</h3>
@@ -226,7 +227,7 @@ export default function ServicoPage({ servico, outrosServicos, acabamentosRecome
           <div className="cp-item-grid cir-reveal cir-reveal--d1">
             {outrosServicos.map(svc => (
               <Link key={svc.id} href={`/servicos/${svc.id}`} className="cp-item-card">
-                <img className="cp-item-img" src={svc.img} alt={svc.nome} />
+                <img className="cp-item-img" {...propsFoto(svc.img)} alt={svc.nome} />
                 <div className="cp-item-body">
                   <span className="cp-item-tag">{svc.tagline}</span>
                   <h3 className="cp-item-title">{svc.nome}</h3>

@@ -1,14 +1,25 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
+import { propsFoto, urlFoto, LARGURA_MINIATURA } from '../lib/imagens'
 
 const ImageCarousel = ({ images, title, autoPlay = true, interval = 5000 }) => {
   const [current, setCurrent] = useState(0)
   const [playing, setPlaying] = useState(autoPlay)
 
+  const [visible, setVisible] = useState(false)
+  const stage = useRef(null)
+
+  // Fora da tela o carrossel para, senão baixaria a galeria inteira sem ninguém ver
   useEffect(() => {
-    if (!playing) return
+    const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting))
+    io.observe(stage.current)
+    return () => io.disconnect()
+  }, [])
+
+  useEffect(() => {
+    if (!playing || !visible) return
     const t = setInterval(() => setCurrent(i => (i + 1) % images.length), interval)
     return () => clearInterval(t)
-  }, [playing, interval, images.length])
+  }, [playing, visible, interval, images.length])
 
   const go = (i) => { setCurrent((i + images.length) % images.length); setPlaying(false) }
 
@@ -16,10 +27,10 @@ const ImageCarousel = ({ images, title, autoPlay = true, interval = 5000 }) => {
     <div className="ic-wrap">
       {title && <h2 className="ic-title">{title}</h2>}
 
-      <div className="ic-stage">
+      <div className="ic-stage" ref={stage}>
         <img
           key={current}
-          src={images[current].src}
+          {...propsFoto(images[current].src, '(max-width: 768px) max(90vw, 450px), min(max(90vw, 720px), 1200px)')}
           alt={images[current].alt}
           className="ic-img"
         />
@@ -47,7 +58,7 @@ const ImageCarousel = ({ images, title, autoPlay = true, interval = 5000 }) => {
       <div className="ic-thumbs">
         {images.map((img, i) => (
           <button key={i} className={`ic-thumb ${i === current ? 'active' : ''}`} onClick={() => go(i)}>
-            <img src={img.src} alt={img.alt} />
+            <img loading="lazy" src={urlFoto(img.src, LARGURA_MINIATURA)} alt={img.alt} />
           </button>
         ))}
       </div>

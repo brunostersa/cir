@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Link from 'next/link'
+import { propsFoto } from '../lib/imagens'
 
 const ACABAMENTOS = [
   {
@@ -106,7 +107,7 @@ export default function AcabamentosSection() {
           </div>
         </div>
         <div className="ac-img-wrap">
-          <img src={ac.img} alt={ac.name} className="ac-img" />
+          <img {...propsFoto(ac.img, '(max-width: 900px) 90vw, 560px')} alt={ac.name} className="ac-img" />
           <div className="ac-img-label">{ac.name}</div>
         </div>
       </div>
