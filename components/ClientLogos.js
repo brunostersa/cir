@@ -68,35 +68,6 @@ export default function ClientLogos({ title = 'Marcas que confiam na CIR' }) {
           </button>
         </div>
       </div>
-
-      <style jsx global>{`
-        .cl-section { background: #fff; padding-top: 4rem; padding-bottom: 4rem }
-        .cl-carousel { position: relative; margin-top: 3rem }
-        .cl-track {
-          display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory;
-          scrollbar-width: none; -ms-overflow-style: none; padding-bottom: .5rem;
-        }
-        .cl-track::-webkit-scrollbar { display: none }
-        .cl-card {
-          flex: 0 0 calc(16.666% - .84rem); scroll-snap-align: start; height: 110px;
-          background: #fff; border: 1px solid var(--cir-l-line); display: flex; align-items: center;
-          justify-content: center; padding: 1.2rem 1.6rem; transition: transform .3s, border-color .3s;
-        }
-        .cl-card:hover { transform: translateY(-3px); border-color: var(--cir-accent) }
-        .cl-card img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain }
-        .cl-nav { display: flex; justify-content: flex-end; gap: .5rem; margin-top: 1rem }
-        .cl-arrow {
-          width: 38px; height: 38px; border: 1px solid var(--cir-l-line); background: transparent;
-          color: var(--cir-l-fg2); cursor: pointer; display: flex; align-items: center; justify-content: center;
-          transition: border-color .2s, color .2s; padding: 0;
-        }
-        .cl-arrow:hover { border-color: var(--cir-accent); color: var(--cir-accent) }
-        .cl-arrow svg { width: 14px; height: 14px }
-        @media (max-width: 640px) {
-          .cl-card { flex: 0 0 calc(33.333% - .7rem); height: 78px; padding: .7rem .8rem }
-          .cl-track { gap: 1rem }
-        }
-      `}</style>
     </div>
   )
 }

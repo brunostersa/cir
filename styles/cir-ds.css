@@ -419,8 +419,13 @@
   background: var(--cir-l-bg); padding: 1.8rem 1.6rem;
   display: flex; flex-direction: column; gap: 1rem;
 }
-.cp-t-stars { display: flex; gap: .15rem; color: var(--cir-gold) }
-.cp-t-stars svg { width: 15px; height: 15px }
+/* A estrela é uma máscara repetida --n vezes, para não repetir o SVG no HTML. */
+.cp-t-stars {
+  --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' stroke='%23000'%3E%3Cpath d='M10 1.5l2.59 5.25 5.8.84-4.2 4.09.99 5.77L10 14.77l-5.18 2.68.99-5.77-4.2-4.09 5.8-.84L10 1.5z'/%3E%3C/svg%3E");
+  width: calc(var(--n) * 15px + (var(--n) - 1) * .15rem); height: 15px; background: var(--cir-gold);
+  -webkit-mask: var(--star) 0 0 / 15px 15px; mask: var(--star) 0 0 / 15px 15px;
+  -webkit-mask-repeat: space no-repeat; mask-repeat: space no-repeat;
+}
 .cp-t-text {
   font-family: var(--cir-serif); font-size: .92rem; font-style: italic;
   line-height: 1.65; color: var(--cir-l-fg2); flex: 1;

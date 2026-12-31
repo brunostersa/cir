@@ -9,13 +9,7 @@ function initials(name) {
 
 function Stars({ count }) {
   return (
-    <div className="cp-t-stars" aria-label={`${count} de 5 estrelas`}>
-      {Array.from({ length: 5 }).map((_, i) => (
-        <svg key={i} viewBox="0 0 20 20" fill={i < count ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1">
-          <path d="M10 1.5l2.59 5.25 5.8.84-4.2 4.09.99 5.77L10 14.77l-5.18 2.68.99-5.77-4.2-4.09 5.8-.84L10 1.5z" />
-        </svg>
-      ))}
-    </div>
+    <div className="cp-t-stars" role="img" aria-label={`${count} de 5 estrelas`} style={{ '--n': count }} />
   )
 }
 

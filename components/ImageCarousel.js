@@ -51,31 +51,6 @@ const ImageCarousel = ({ images, title, autoPlay = true, interval = 5000 }) => {
           </button>
         ))}
       </div>
-
-      <style jsx>{`
-        .ic-wrap { width: 100% }
-        .ic-title { font-family: var(--cir-serif); font-size: clamp(1.4rem, 2.2vw, 2.2rem); font-weight: 700; color: inherit; margin-bottom: 2.5rem; line-height: 1.15 }
-        .ic-stage { position: relative; overflow: hidden; height: 480px }
-        .ic-img { width: 100%; height: 100%; object-fit: cover; filter: brightness(.75) saturate(.55); display: block }
-        .ic-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65) 0%, transparent 55%); display: flex; flex-direction: column; justify-content: flex-end; padding: 2.5rem }
-        .ic-slide-title { font-family: var(--cir-serif); font-size: 1.3rem; font-weight: 700; color: #fff; margin-bottom: .4rem }
-        .ic-slide-desc { font-family: var(--cir-sans); font-size: .78rem; font-weight: 400; color: rgba(255,255,255,.75); line-height: 1.6 }
-        .ic-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(12,11,9,.6); border: 1px solid rgba(255,255,255,.12); color: #fff; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background .2s; padding: 0 }
-        .ic-nav svg { width: 18px; height: 18px }
-        .ic-nav:hover { background: rgba(232,97,58,.85) }
-        .ic-nav--prev { left: 1.5rem }
-        .ic-nav--next { right: 1.5rem }
-        .ic-dots { position: absolute; bottom: 1.5rem; right: 2.5rem; display: flex; gap: 6px }
-        .ic-dot { width: 20px; height: 2px; background: rgba(255,255,255,.25); border: none; cursor: pointer; padding: 0; transition: background .3s, width .3s }
-        .ic-dot.active { background: #fff; width: 32px }
-        .ic-counter { position: absolute; top: 1.5rem; left: 2rem; font-family: var(--cir-sans); font-size: .62rem; font-weight: 400; letter-spacing: .14em; color: rgba(255,255,255,.4) }
-        .ic-thumbs { display: flex; gap: 2px; margin-top: 2px; overflow-x: auto }
-        .ic-thumb { flex-shrink: 0; width: 72px; height: 52px; overflow: hidden; border: none; cursor: pointer; padding: 0; opacity: .45; transition: opacity .3s }
-        .ic-thumb.active, .ic-thumb:hover { opacity: 1 }
-        .ic-thumb img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.4) }
-        .ic-thumb.active img, .ic-thumb:hover img { filter: saturate(.8) }
-        @media (max-width: 768px) { .ic-stage { height: 300px } .ic-thumbs { display: none } }
-      `}</style>
     </div>
   )
 }

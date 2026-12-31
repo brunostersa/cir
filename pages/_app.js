@@ -1,5 +1,6 @@
 import '../styles/globals.css'
 import '../styles/cir-ds.css'
+import '../styles/components.css'
 import Head from 'next/head'
 import { useEffect } from 'react'
 import { useRouter } from 'next/router'

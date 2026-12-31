@@ -127,40 +127,6 @@ export default function ProductsCarousel() {
           </WhatsAppLink>
         ))}
       </div>
-
-      <style jsx global>{`
-        .pc-section { overflow: hidden; padding-bottom: 5rem }
-        .pc-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 3rem; gap: 2rem }
-        .pc-h2 { margin-bottom: 0 !important }
-        .pc-controls { display: flex; align-items: center; gap: 1.5rem; flex-shrink: 0 }
-        .pc-orcamento { font-size: .72rem !important; padding: .65rem 1.4rem !important; white-space: nowrap }
-        .pc-nav { display: flex; gap: .5rem }
-        .pc-arrow { width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.12); background: transparent; color: var(--cir-fg2); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: border-color .2s, color .2s }
-        .pc-arrow:hover { border-color: var(--cir-accent); color: var(--cir-accent) }
-        .pc-arrow svg { width: 16px; height: 16px }
-        .pc-track { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 1.5rem; scrollbar-width: none; -ms-overflow-style: none; margin: 0 calc(var(--cir-gutter) * -1); padding-left: var(--cir-gutter); padding-right: var(--cir-gutter) }
-        .pc-track::-webkit-scrollbar { display: none }
-        .pc-card { flex: 0 0 calc(33.333% - .7rem); min-width: 260px; scroll-snap-align: start; text-decoration: none; display: flex; flex-direction: column; border: 1px solid rgba(255,255,255,.06); transition: border-color .3s, transform .3s }
-        .pc-card:hover { border-color: rgba(232,97,58,.35); transform: translateY(-3px) }
-        .pc-img-wrap { position: relative; height: 220px; overflow: hidden }
-        .pc-img { width: 100%; height: 100%; object-fit: cover; filter: brightness(.78) saturate(.55); transition: filter .5s, transform .5s }
-        .pc-card:hover .pc-img { filter: brightness(.88) saturate(.75); transform: scale(1.04) }
-        .pc-badge { position: absolute; top: 1rem; left: 1rem; font-family: var(--cir-sans); font-size: .57rem; font-weight: 600; letter-spacing: .14em; color: var(--cir-bg); background: var(--cir-gold); padding: .22rem .6rem }
-        .pc-body { padding: 1.4rem 1.5rem; display: flex; flex-direction: column; flex: 1; background: rgba(255,255,255,.018) }
-        .pc-name { font-family: var(--cir-serif); font-size: 1rem; font-weight: 700; color: var(--cir-fg); line-height: 1.2; margin-bottom: .5rem }
-        .pc-desc { font-family: var(--cir-sans); font-size: .78rem; font-weight: 400; color: var(--cir-fg2); line-height: 1.65; margin-bottom: 1.2rem; flex: 1 }
-        .pc-footer { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.06); padding-top: 1rem }
-        .pc-price { font-family: var(--cir-sans); font-size: .68rem; font-weight: 400; color: var(--cir-gold); letter-spacing: .03em }
-        .pc-cta-link { font-family: var(--cir-sans); font-size: .68rem; font-weight: 600; letter-spacing: .1em; color: var(--cir-accent); transition: letter-spacing .25s }
-        .pc-card:hover .pc-cta-link { letter-spacing: .18em }
-        @media (max-width: 1024px) { .pc-card { flex: 0 0 calc(50% - .5rem) } }
-        @media (max-width: 640px) {
-          .pc-card { flex: 0 0 80vw }
-          .pc-header { flex-direction: column; align-items: flex-start; gap: 1.5rem }
-          .pc-controls { width: 100%; justify-content: space-between }
-          .pc-orcamento { display: none }
-        }
-      `}</style>
     </section>
   )
 }
