@@ -5,6 +5,7 @@ import WhatsAppLink from '../../components/WhatsAppLink'
 import acabamentos from '../../data/acabamentos.json'
 import Head from 'next/head'
 import Link from 'next/link'
+import { propsFoto } from '../../lib/imagens'
 
 export async function getStaticProps() {
   return {
@@ -104,7 +105,7 @@ export default function AcabamentosHub({ acabamentos }) {
         <div className="cp-item-grid cir-reveal cir-reveal--d1">
           {acabamentos.map((ac) => (
             <Link key={ac.id} href={`/acabamentos/${ac.id}`} className="cp-item-card">
-              <img className="cp-item-img" src={ac.img} alt={`${ac.nome} - CIR Gráfica`} />
+              <img className="cp-item-img" {...propsFoto(ac.img)} alt={`${ac.nome} - CIR Gráfica`} />
               <div className="cp-item-body">
                 <span className="cp-item-tag">{ac.tagline}</span>
                 <h3 className="cp-item-title">{ac.nome}</h3>

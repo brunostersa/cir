@@ -5,6 +5,7 @@ import WhatsAppLink from '../../components/WhatsAppLink'
 import servicos from '../../data/servicos.json'
 import Head from 'next/head'
 import Link from 'next/link'
+import { propsFoto } from '../../lib/imagens'
 
 export async function getStaticProps() {
   return {
@@ -109,7 +110,7 @@ export default function ServicosHub({ servicos }) {
         <div className="cp-item-grid cir-reveal cir-reveal--d1">
           {servicos.map((svc) => (
             <Link key={svc.id} href={`/servicos/${svc.id}`} className="cp-item-card">
-              <img className="cp-item-img" src={svc.img} alt={`${svc.nome} - CIR Gráfica`} />
+              <img className="cp-item-img" {...propsFoto(svc.img)} alt={`${svc.nome} - CIR Gráfica`} />
               <div className="cp-item-body">
                 <span className="cp-item-tag">{svc.tagline}</span>
                 <h3 className="cp-item-title">{svc.nome}</h3>

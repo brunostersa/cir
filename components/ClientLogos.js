@@ -54,7 +54,7 @@ export default function ClientLogos({ title = 'Marcas que confiam na CIR' }) {
         <div className="cl-track" ref={track}>
           {CLIENTS.map((c, i) => (
             <div key={c.slug} className="cl-card cir-reveal" style={{ animationDelay: `${i * 0.04}s` }}>
-              <img src={`/logos-clientes/${c.slug}.png`} alt={c.name} loading="lazy" />
+              <img loading="lazy" src={`/img/logos-clientes/${c.slug}.webp`} alt={c.name} />
             </div>
           ))}
         </div>

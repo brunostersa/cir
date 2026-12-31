@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import WhatsAppLink from './WhatsAppLink'
+import { propsFoto } from '../lib/imagens'
 
 const WA_MESSAGE = 'Olá! Acessei o site e gostaria de solicitar um orçamento'
 
@@ -113,7 +114,7 @@ export default function ProductsCarousel() {
             style={{ animationDelay: `${i * 0.06}s` }}
           >
             <div className="pc-img-wrap">
-              <img src={p.img} alt={p.alt} className="pc-img" loading="lazy" />
+              <img {...propsFoto(p.img)} alt={p.alt} className="pc-img" />
               <span className="pc-badge">{p.tag}</span>
             </div>
             <div className="pc-body">
